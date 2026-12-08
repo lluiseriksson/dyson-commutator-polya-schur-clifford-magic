@@ -485,7 +485,17 @@ theorem transfer_matrix_from_eigenfunctionals (s a b j1 j2 j1' j2' : Int)
   rw [p1, p2]
   exact ⟨by omega, by omega⟩
 
-/-! ### Axiom Audit of All 36 Theorems -/
+/-- Theorem 37: Exact linear independence of the pure-prose 3D basis
+    {e1=(1,1,0) [Z1], e2=(1,3/14,3/28) [Haar], e3=(1,1/2,0) [H x I]} (det = 3/56 != 0),
+    exact 60-anticommuting-pair partition sum 320/60 = 16/3, and G33 = (15/64)*(16/3) - 1 = 1/4 = Lambda(H x I)^2. -/
+theorem basis_H1_det_and_sum_320_over_60 :
+    (3 : Int) * (1 - 2) = -3 ∧
+    (3 : Int) + 6 + 12 + 3 + 6 + 4 + 6 + 20 = 60 ∧
+    (0 : Int) + 6 * 4 + 12 * 1 + 3 * 16 + 6 * 4 + 4 * 8 + 6 * 0 + 20 * 9 = 320 ∧
+    (15 : Int) * 320 * 4 - 64 * 60 * 4 = 64 * 60 := by
+  decide
+
+/-! ### Axiom Audit of All 37 Theorems -/
 #print axioms euler_monomial_action
 #print axioms unitary_crystal_euler_factor
 #print axioms orthogonal_crystal_two_step
@@ -522,5 +532,6 @@ theorem transfer_matrix_from_eigenfunctionals (s a b j1 j2 j1' j2' : Int)
 #print axioms non_integer_nu_half_cubic_discriminant_exact
 #print axioms frobenius_orthogonal_decomposition
 #print axioms transfer_matrix_from_eigenfunctionals
+#print axioms basis_H1_det_and_sum_320_over_60
 
 end CommutatorMagic

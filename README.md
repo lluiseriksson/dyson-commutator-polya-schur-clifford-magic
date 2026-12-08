@@ -16,7 +16,7 @@
 
 ## Verification & Reproducibility
 
-- **Lean 4.36.0 (`lean/CommutatorMagic.lean`):** 36 zero-import constructive theorems (`lean -DwarningAsError=true lean/CommutatorMagic.lean`, `0 sorry`, `0 Classical.choice`, only `[propext, Quot.sound]` or `[]`).
+- **Lean 4.36.0 (`lean/CommutatorMagic.lean`):** 37 zero-import constructive theorems (`lean -DwarningAsError=true lean/CommutatorMagic.lean`, `0 sorry`, `0 Classical.choice`, only `[propext, Quot.sound]` or `[]`).
 - **Exact-$\mathbb{Q}/\mathbb{Q}(\zeta_8)$ Verifier (`python/verify_zero_float.py`):** AST-audited (`0` float literals, `0 float()`, `0 /`, `0 **`, `0 limit_denominator`), producing 16 SHA-256 certificates (`C01`–`C16`) + `certificates/MANIFEST.json`.
 - **Adversarial Test Suite (`tests/test_adversarial.py`):** 65 `pytest` checks.
 - **Manuscript & Figures (`paper/main.tex`, `paper/main.pdf`, `scripts/generate_figures.py`):** 3 publication-grade 300-DPI STIX figures.
