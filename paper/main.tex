@@ -63,10 +63,10 @@ At $p = 1$ ($\beta = 2$, unitary) and $p = 2$ ($\beta = 1$, orthogonal), Rolle's
   c_{2j}^{(\beta)}(P_r, Q_s) \;=\; \frac{(r)_j^\downarrow (s)_j^\downarrow (m-r)_j^\downarrow (m-s)_j^\downarrow}{j!\,(m)_{2j}^\downarrow\,(m + 2/\beta)_j^\downarrow}
   \;=\; c_{2j}^{(2)}(P_r, Q_s)\prod_{k=0}^{j-1}\frac{m+1-k}{m - k + 2/\beta}
 \]
-for \emph{all} $m \ge 2$, $1 \le j \le r \le s$ ($r + s \le m$), and \emph{all} $\beta > 0$. As $\beta \to \infty$, the PDE decouples into two classical Jacobi ODEs, proving $\chi_{m,r,s}^{(\infty)}(x) = x^{m-2r}\prod_{k=1}^r(x^2 - t_k^*(1-t_k^*))$ where $t_k^* \in (0,1)$ are the zeros of $P_r^{(s-r, m-r-s)}(1-2t)$, whence $\chi_{m,r,s}^{U(m)}(x)$, $\chi_{m,r,s}^{O(m)}(x)$, and all $\chi_{m,r,s}^{(2/p)}(x)$ are strictly real-rooted for all $(m,r,s)$.
+for \emph{all} $m \ge 2$, $1 \le j \le r \le s$ ($r + s \le m$), and \emph{all} $\beta > 0$. As $\beta \to \infty$, the PDE decouples into two classical Jacobi ODEs, proving $\chi_{m,r,s}^{(\infty)}(x) = x^{m-2r}\prod_{k=1}^r(x^2 - t_k^*(1-t_k^*))$ where $t_k^* \in (0,1)$ are the zeros of $P_r^{(s-r, m-r-s)}(1-2t)$, whence $\chi_{m,r,s}^{U(m)}(x)$, $\chi_{m,r,s}^{O(m)}(x)$, and all $\chi_{m,r,s}^{(2/p)}(x)$ are real-rooted for all $(m,r,s)$ (with all $r$ roots in $y = x^2$ simple and strictly in $(0, \frac{1}{4})$ for every finite $p \ge 1$, and $x = 0$ of multiplicity $m - 2r$).
 \textbf{Third (Theorem~\ref{thm:clifford}),} we prove that for every $n \ge 2$ ($d = 2^n$) and every non-identity $n$-qubit Pauli pair $(A, B)$, both the complex Clifford group $\mathrm{Cl}_n$ (a unitary $3$-design) and the real Clifford group $\mathrm{Cl}_n^{\R} \subset O(2^n)$ (an orthogonal $3$-design) shatter real-rootedness with \emph{zero real roots}, matching the Euler law at $j = 1$ ($p_{\mathrm{anti}}^{\R}/p_{\mathrm{anti}}^{\C} = \frac{d+1}{d+2}$) while breaking it for $j \ge 2$; at $d = 4$, exact constants on diagonal (and stabilizer-diagonalizable) representatives $\gamma_{4,2}^{\mathrm{Cl}_2} = \frac{6}{5} = 2\gamma_{4,2}^{U(4)}$ (ratio $\frac{135}{8} > 9$) and $\gamma_{4,2}^{\mathrm{Cl}_2^{\R}} = 1 = \frac{5}{2}\gamma_{4,2}^{O(4)}$ (ratio $\frac{81}{4} > 9$) settle the sharp $t$-design order $t^*(4) = 4$ over both $\calH_4(\C)$ (unitary) and $\Sym_4(\R)$ (orthogonal).
 \textbf{Fourth (Theorem~\ref{thm:magic-doping}),} proving the exact Pauli quartic identity $\frac{1}{15}\sum_{P \neq I}\det(i[P, M]) = \frac{64}{15}(1 + \Lambda(M))$ with $\Lambda(M) := J_1(M) - 2 J_2(M)$ and a closed $3\times 3$ rank-$1$ symmetric bilinear contraction theorem on the $3$-dimensional linear span of $\mathrm{Cl}_2$-invariant quartic tensors (anchored by $B(M_0, M_0) = 0$ at $M_0 = \frac{1}{2}(XX+XY+YX+YY)$), we prove that $k$-layer $D$-doped Clifford circuits $U_k = C_0 D C_1 \cdots D C_k$ satisfy $\gamma_{4,2}^{(k)}(D) = \frac{3}{5}(1 + \lambda(D)^k)$ for \emph{every} $D \in U(4)$ and \emph{every} $k \ge 0$, yielding exact diagonal/stabilizer real-rootedness thresholds $k^*(T\otimes I) = 9$, $k^*(\mathrm{CT}) = 6$, $k^*(T\otimes T) = 4$, $k^*(\mathrm{CS}) = 2$, together with explicit $1$-layer knife-edge ($D_{\mathrm{crit}}$, $\lambda = \frac{1}{15}$, ratio $= 9$, $\Delta = 0$), rational Householder ($H_{(1,1,1,0)}$, $\lambda = \frac{7}{135}$, floor $\frac{2}{2025}$), and super-Haar ($D_{\mathrm{sup}} = \mathrm{CS}\,H^{\otimes 2}\mathrm{CS}$, $\lambda = -\frac{1}{5}$, ratio $\frac{27}{4} < \frac{81}{10} < \frac{135}{16}$, floor $\frac{4}{225} = 4\times$ Haar $U(4)$) witnesses.
-All algebraic theorems and exact computations are verified by $34$ zero-import constructive Lean~4.36.0 theorems ($0$ \texttt{sorry}, $0$ \texttt{Classical.choice}), $16$ AST-pure exact-$\Q/\Q(\zeta_8)$ SHA-256 certificates, and $65$ adversarial \texttt{pytest} checks.
+All algebraic theorems and exact computations are verified by $36$ zero-import constructive Lean~4.36.0 theorems ($0$ \texttt{sorry}, $0$ \texttt{Classical.choice}), $16$ AST-pure exact-$\Q/\Q(\zeta_8)$ SHA-256 certificates, and $65$ adversarial \texttt{pytest} checks.
 \end{abstract}
 
 \section{Introduction}
@@ -113,7 +113,7 @@ In this paper, we resolve \textbf{OP1}, \textbf{OP2}, and \textbf{OP3} in a unif
 \section{All-\texorpdfstring{$d$}{d} P\'olya--Schur Real-Rootedness and the Frozen-Crystal Euler Hierarchy}
 \label{sec:polya-schur}
 
-Recall that a real entire function $\varphi(t) = \sum_{j=0}^\infty \frac{\lambda_j}{j!} t^j$ belongs to the Laguerre--P\'olya class $\LP$ if it is the uniform limit on compact subsets of $\C$ of real polynomials with only nonpositive real zeros and nonnegative coefficients. By the classical P\'olya--Schur theorem \cite{PolyaSchur1914,BorceaBranden2009}, if $\varphi \in \LP$, then the diagonal operator $T_\varphi\bigl(\sum_j a_j t^j\bigr) := \sum_j \lambda_j a_j t^j$ preserves the set of real polynomials having only real nonpositive zeros; moreover, when $\varphi(0) \neq 0$ and $\varphi$ is transcendental with infinitely many strictly negative zeros (such as $\cosh(\sqrt{t})$), $T_\varphi$ maps any nonconstant polynomial with nonpositive real zeros (not all zero) to one with \emph{simple} strictly negative real zeros \cite{PolyaSchur1914}.
+Recall that a real entire function $\varphi(t) = \sum_{j=0}^\infty \frac{\lambda_j}{j!} t^j$ belongs to the Laguerre--P\'olya class $\LP$ if it is the uniform limit on compact subsets of $\C$ of real polynomials with only nonpositive real zeros and nonnegative coefficients. By the classical P\'olya--Schur theorem \cite{PolyaSchur1914,BorceaBranden2009}, if $\varphi \in \LP$, then the diagonal operator $T_\varphi\bigl(\sum_j a_j t^j\bigr) := \sum_j \lambda_j a_j t^j$ preserves the set of real polynomials having only real nonpositive zeros; moreover, when $\varphi(0) \neq 0$ and $\varphi$ is transcendental with infinitely many strictly negative zeros (such as $\cosh(\sqrt{t})$), $T_\varphi$ maps any nonconstant polynomial with \emph{strictly negative} real zeros (in particular $p(0) \neq 0$) to one with \emph{simple} strictly negative real zeros \cite{PolyaSchur1914}.
 
 \begin{definition}[All-$\beta$ Dyson Commutator Constants and Frozen-Crystal Limit]
 \label{def:dyson-gamma}
@@ -184,7 +184,7 @@ Its zeros satisfy $((1+\sqrt{t})/(1-\sqrt{t}))^d = -1$, i.e.\ $\sqrt{t} = i \tan
   \]
   which is of genus $0$ with infinitely many simple strictly negative real zeros.
 \end{enumerate}
-By the P\'olya--Schur theorem \cite{PolyaSchur1914}, since $\lambda_0^{(1)} = \lambda_0^{(2)} = 1 \neq 0$, $T_{\lambda^{(1)}}(f_0)$ has degree $m$ with all $m$ roots real and strictly negative, and applying the transcendental genus-$0$ multiplier $T_{\lambda^{(2)}}$ produces $Q_d^{(\infty)} = T_{\lambda^{(2)}} \circ T_{\lambda^{(1)}}(f_0)$ with all $m$ roots real, simple, and strictly negative, proving (a).
+By the P\'olya--Schur theorem \cite{PolyaSchur1914}, since $\lambda_0^{(1)} = \lambda_0^{(2)} = 1 \neq 0$, $T_{\lambda^{(1)}}(f_0)$ has degree $m$ and constant term $T_{\lambda^{(1)}}(f_0)(0) = f_0(0) = 1 \neq 0$, so all $m$ of its roots are real and strictly negative; applying the transcendental genus-$0$ multiplier $T_{\lambda^{(2)}}$ then produces $Q_d^{(\infty)} = T_{\lambda^{(2)}} \circ T_{\lambda^{(1)}}(f_0)$ with all $m$ roots real, simple, and strictly negative, proving (a).
 
 (b) On each monomial $x^{d-2j}$, applying $\frac{1}{2(d+q)}((d+2q) + x\frac{d}{dx})$ multiplies the coefficient by $\frac{(d+2q)+(d-2j)}{2(d+q)} = \frac{d+q-j}{d+q}$ (Lean Theorem~1). Taking the product over $q = 1, \dots, p$ produces
 \[
@@ -314,11 +314,11 @@ while by Lean Theorem~10, the coefficient of $a_k$ factors as $2(r - k)(m - r + 
 \end{equation}
 Since $c_0^{(\beta)} = 1$, telescoping \eqref{eq:two-term-rec} proves \eqref{eq:chi-exact} for all $(m, r, s, j)$ and all $\beta > 0$ (verified directly against $21$ exact symbolic $\beta$-Jacobi integrals in \texttt{C04}).
 
-(b) Letting $\nu \to 0$ ($\beta \to \infty$) in \eqref{eq:kaneko-pde}, the coupling term vanishes identically and $\mathcal{L}_1, \mathcal{L}_2$ decouple into two independent copies of the classical Jacobi ODE
+(b) Because the support $[0, 1]^r$ of $\mu_{m,r,s}^{(\beta)}$ is compact, every coefficient of the monic symmetric polynomial $F^{(\beta)}(u_1, u_2)$ is uniformly bounded as $\beta \to \infty$ ($\nu \to 0$). On the finite-dimensional space of monic symmetric polynomials of degree $r$ in each variable, the linear PDE system $\mathcal{L}_1 F = \mathcal{L}_2 F = 0$ in \eqref{eq:kaneko-pde} depends continuously on $\nu \ge 0$, and at $\nu = 0$ the coupling term vanishes identically so $\mathcal{L}_1, \mathcal{L}_2$ decouple into two independent copies of the classical Jacobi ODE
 \[
   u(1 - u) h''(u) + \bigl[(s - r + 1) - (m - 2r + 2) u\bigr] h'(u) + r(m - r + 1) h(u) \;=\; 0,
 \]
-whose unique monic degree-$r$ polynomial solution is the monic Jacobi polynomial $\widetilde{P}_r^{(s-r, m-r-s)}(1 - 2u)$ \cite{Szego1975}. Hence $F^{(\infty)}(u_1, u_2) = \prod_{k=1}^r (u_1 - t_k^*)(u_2 - t_k^*)$, where $0 < t_1^* < \dots < t_r^* < 1$ are the $r$ distinct zeros of $P_r^{(s-r, m-r-s)}(1 - 2t)$. Restricting to $u_1 + u_2 = 1$, $u_1 u_2 = x^2$ gives \eqref{eq:jacobi-pushforward} (cross-checked via exact companion-matrix resultants across all $2 \le m \le 9$ in \texttt{C03}).
+whose unique monic degree-$r$ polynomial solution is the monic Jacobi polynomial $\widetilde{P}_r^{(s-r, m-r-s)}(1 - 2u)$ \cite{Szego1975}. By compactness and uniqueness of the $\nu = 0$ solution, $F^{(\beta)}(u_1, u_2) \to F^{(\infty)}(u_1, u_2) = \prod_{k=1}^r (u_1 - t_k^*)(u_2 - t_k^*)$ as $\beta \to \infty$, where $0 < t_1^* < \dots < t_r^* < 1$ are the $r$ distinct zeros of $P_r^{(s-r, m-r-s)}(1 - 2t)$. Restricting to $u_1 + u_2 = 1$, $u_1 u_2 = x^2$ (where $c_{2j}^{(\beta)} \to c_{2j}^{(\infty)}$ explicitly by \eqref{eq:chi-exact}) gives \eqref{eq:jacobi-pushforward} (cross-checked via exact companion-matrix resultants across all $2 \le m \le 9$ in \texttt{C03}).
 
 (c) By \eqref{eq:chi-exact}, $c_{2j}^{(2/p)} / c_{2j}^{(\infty)} = (m)_j^\downarrow / (m + p)_j^\downarrow = \prod_{q=1}^p \frac{m + q - j}{m + q}$, which is identically the action of $\prod_{q=1}^p \frac{1}{2(m+q)}((m+2q) + x\frac{d}{dx})$ on $\chi_{m,r,s}^{(\infty)}(x)$. Since every $t_k^* \in (0, 1)$, we have $y_k^* := t_k^*(1 - t_k^*) \in (0, \frac{1}{4}]$. Applying Rolle's theorem $p$ times to $y \mapsto y^{m+q-r} h(y)$ (note that a double root $y_k^* = y_\ell^*$ at $t_k^* + t_\ell^* = 1$ drops multiplicity by $1$ on each derivative step, splitting immediately into distinct positive roots once $p \ge 1$, as verified in Lean Theorem~32 and illustrated in Figure~\ref{fig:interlacing}(b)) proves all-$(m, r, s)$ real-rootedness for $U(m)$, $O(m)$, and every $\beta = 2/p$.
 \end{proof}
@@ -446,7 +446,7 @@ since every commuting pair produces a unique $R$ and every quadruple in $\calQ_2
 \label{thm:magic-doping}
 \leavevmode
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2em]
-  \item \textbf{Universal exponential contraction law (all $D \in U(4)$, all $k \ge 0$):} For every $D \in U(4)$ and every integer $k \ge 0$, on all diagonal representatives $A, B \in \mathrm{Diag}_4(\R)$ (and all pairs simultaneously diagonalizable in any $2$-qubit stabilizer basis), the $k$-layer doped Clifford ensemble $\mu_k(D)$ in \eqref{eq:doped-circuit} obeys \eqref{eq:rank1-fact} with exact commutator constants
+  \item \textbf{Universal exponential contraction law (all $D \in U(4)$, all $k \ge 0$):} For every $D \in U(4)$ and every integer $k \ge 0$ (with the convention $0^0 := 1$ at $k = 0$), on all diagonal representatives $A, B \in \mathrm{Diag}_4(\R)$ (and all pairs simultaneously diagonalizable in any $2$-qubit stabilizer basis), the $k$-layer doped Clifford ensemble $\mu_k(D)$ in \eqref{eq:doped-circuit} obeys \eqref{eq:rank1-fact} with exact commutator constants
   \begin{equation}
   \label{eq:doped-exp-law}
     \gamma_{4,1}^{(k)}(D) \;=\; \frac{4}{15},
@@ -459,7 +459,7 @@ since every commuting pair produces a unique $R$ and every quadruple in $\calQ_2
     \lambda(D)^k \;\le\; \frac{1}{15}.
   \end{equation}
   More generally, for arbitrary (non-diagonal) involutions $X, Y \in \calM_2$, $\E_{U \sim \mu_k(D)}\det(xI_4 - i[X, U Y U^*]) = x^4 - \frac{64}{15}x^2 + \frac{64}{15}(1 + \lambda(D)^k \Lambda(X)\Lambda(Y))$, which explicitly exhibits basis dependence off stabilizer bases whenever $\lambda(D) \neq 0$.
-  \item \textbf{Exact $2 \times 2$ Clifford transfer matrix:} On the two-dimensional expectation vector $(J_1, J_2)^\top$, each doped layer acts as an exact affine map $(J_1', J_2')^\top = A(D)(J_1, J_2)^\top + b(D)$ where $A(D) = \left(\begin{smallmatrix} \alpha & 4\beta \\ \beta & \alpha \end{smallmatrix}\right)$ has universal Haar fixed point $(\frac{3}{14}, \frac{3}{28})^\top$ (annihilating $\Lambda$) and universal left eigenvector $(1, -2)$ with eigenvalue $\alpha - 2\beta = \lambda(D)$.
+  \item \textbf{Exact $2 \times 2$ Clifford transfer matrix (all $D \in U(4)$):} For every $D \in U(4)$, on the two-dimensional expectation vector $(J_1, J_2)^\top$, each doped layer acts as an exact affine map $(J_1', J_2')^\top = A(D)(J_1, J_2)^\top + b(D)$ where $A(D) = \left(\begin{smallmatrix} \alpha & 4\beta \\ \beta & \alpha \end{smallmatrix}\right)$ and $b(D) = \frac{3(1 - \alpha - 2\beta)}{28}\binom{2}{1}$, having universal Haar fixed point $(\frac{3}{14}, \frac{3}{28})^\top$ (annihilating $\Lambda$) and universal left eigenvectors $(1, -2)$ (eigenvalue $\alpha - 2\beta = \lambda(D)$) and $(1, 2)$ (eigenvalue $\alpha + 2\beta$).
   \item \textbf{Sharp critical layer counts and extremal $1$-layer witnesses:} Table~\ref{tab:gates} summarizes exact rational $\lambda(D)$, $A(D)$, and critical thresholds $k^*(D)$ for canonical gates, including:
   \begin{itemize}[leftmargin=1.5em]
     \item $T \otimes I$: $\lambda = \frac{11}{15} \implies k^* = 9$ ($k \le 8$ shatters, $k \ge 9$ universally real-rooted);
@@ -506,17 +506,29 @@ Substituting $X = D^* P D$ and averaging over $P \in \calP_2 \setminus \{I\}$ yi
 \]
 where $\lambda(D^*) = \lambda(D)$ follows from $\sum_{P,Q \neq I}\det(i[P, D Q D^*]) = \sum_{P,Q \neq I}\det(i[D^* P D, Q])$. Inducting on $k$ from any $X, Y \in \calM_2$ yields $\E_{U \sim \mu_k(D)}[\det(i[X, U Y U^*])] = \frac{64}{15}(1 + \lambda(D)^k \Lambda(X)\Lambda(Y))$. Specializing to $X = Y = Z \otimes I$ (where $\Lambda = 1$) gives $c_4^{(k)}(Z_1, Z_1) = \frac{64}{15}(1 + \lambda(D)^k)$ and $\gamma_{4,2}^{(k)}(D) = \frac{3}{5}(1 + \lambda(D)^k)$ (verified exhaustively across all $15 \times 11{,}520 = 172{,}800$ pure-integer terms for $k = 2$ on $\mathrm{CS}$ in \texttt{C14}). Applying \cite[Theorem~5.2(a)]{Eriksson2026CommutatorEuler} for $S_4$-bi-invariant measures on diagonal representatives $A, B \in \mathrm{Diag}_4(\R)$ together with Lean Theorem~19 ($\frac{135}{16}(1+\lambda^k) \le 9 \iff \lambda^k \le \frac{1}{15}$) yields \eqref{eq:magic-wall}.
 
-(b)--(c) Explicit exact $\Q(\zeta_8)$ computation of $R(D)$ and the induced $2 \times 2$ affine action on $(J_1, J_2)$ (\texttt{C10}, \texttt{C11}) yields the entries of Table~\ref{tab:gates}, confirming $A_{11} = A_{22}$, $A_{12} = 4 A_{21}$, $b_1 = 2 b_2$, and Haar fixed point $(\frac{3}{14}, \frac{3}{28})$ (Lean Theorems~17--18). All sharp integer thresholds $k^* \in \{9, 6, 4, 2\}$ and the three $1$-layer witnesses ($D_{\mathrm{crit}}$, $H_u$, $D_{\mathrm{sup}}$) are proved constructively in Lean Theorems~20--27 and certified in \texttt{C10}--\texttt{C12}.
+(b) Equip $\mathcal{W}_3 \subset (\R^{15})^{\otimes 4}$ with the standard Frobenius inner product $\langle \mathcal{T}(X), \mathcal{T}(Y) \rangle_F := \sum_{a,b,c,d=1}^{15} \mathcal{T}(X)_{abcd}\mathcal{T}(Y)_{abcd}$. By transitivity of $\mathrm{Cl}_2$ on the $15$ single Paulis, the $45$ commuting pairs ($45 \cdot 6 = 270$ ordered tuples, each entry $J_2/45$), the $60$ anticommuting pairs ($60 \cdot 6 = 360$ tuples, each entry $J_3/60 = (1-J_1-2J_2)/120$), and the $45$ $\calQ_2$-quadruples ($45 \cdot 24 = 1080$ tuples, each entry $s_{abcd} Q_2/45 = -s_{abcd} J_2/90$ by Lemma~\ref{lem:pauli-quartic}(b), with $\calQ_3$ vanishing by Lemma~\ref{lem:pauli-quartic}(c)), direct summation yields
+\begin{align*}
+  \langle \mathcal{T}(X), \mathcal{T}(Y) \rangle_F
+  &\;=\; \frac{1}{15} J_1(X) J_1(Y) + \frac{4}{15} J_2(X) J_2(Y) + \frac{1}{40}\bigl(1 - J_1(X) - 2 J_2(X)\bigr)\bigl(1 - J_1(Y) - 2 J_2(Y)\bigr) \\
+  &\;=\; \frac{1}{70} \;+\; \frac{1}{30}\,\Lambda(X)\Lambda(Y) \;+\; \frac{7}{120}\,S(X) S(Y),
+\end{align*}
+where $S(X) := J_1(X) + 2 J_2(X) - \frac{3}{7}$ (the algebraic identity cleared by $840$ is proved constructively in Lean Theorem~35). Thus the three linear functionals $(1, \Lambda, S)$ are pairwise orthogonal on $\mathcal{W}_3$, with dual orthogonal basis $\{v_0, v_\Lambda, v_S\}$ ($v_0 = \mathcal{T}_{\mathrm{Haar}}$). Now let $T_D : \mathcal{W}_3 \to \mathcal{W}_3$ be the linear operator $T_D(\mathcal{T}(X)) := \E_{C \sim \mathrm{Cl}_2}[\mathcal{T}(D C X C^* D^*)]$. Because $R(D) \in O(15)$ acts orthogonally on $(\R^{15})^{\otimes 4}$, the Frobenius adjoint of $T_D$ is precisely $T_D^\dagger = T_{D^*}$. By part~(a), for \emph{every} $D \in U(4)$ (hence also $D^*$), $T_D(v_0) = T_{D^*}(v_0) = v_0$ and $\Lambda(T_{D^*}(w)) = \lambda(D)\Lambda(w)$ for all $w \in \mathcal{W}_3$. Taking adjoints gives
+\[
+  \langle T_D(v_\Lambda), w \rangle_F \;=\; \langle v_\Lambda, T_{D^*}(w) \rangle_F \;=\; \frac{1}{30}\,\Lambda(T_{D^*}(w)) \;=\; \frac{1}{30}\,\lambda(D)\Lambda(w) \;=\; \langle \lambda(D) v_\Lambda, w \rangle_F
+\]
+for all $w \in \mathcal{W}_3$, so $T_D(v_\Lambda) = \lambda(D) v_\Lambda$. Consequently, $T_D$ preserves the orthogonal complement $\mathrm{span}\{v_S\}$ of $\mathrm{span}\{v_0, v_\Lambda\}$, whence $S(T_D(w)) = \mu(D) S(w)$ for a scalar $\mu(D) \in \R$. Setting $\alpha := \frac{\mu(D) + \lambda(D)}{2}$ and $\beta := \frac{\mu(D) - \lambda(D)}{4}$ (so $\alpha - 2\beta = \lambda(D)$ and $\alpha + 2\beta = \mu(D)$), solving the two decoupled eigenfunctional equations $J_1' - 2 J_2' = (\alpha - 2\beta)(J_1 - 2 J_2)$ and $J_1' + 2 J_2' - \frac{3}{7} = (\alpha + 2\beta)(J_1 + 2 J_2 - \frac{3}{7})$ yields $A(D) = \left(\begin{smallmatrix} \alpha & 4\beta \\ \beta & \alpha \end{smallmatrix}\right)$ and $b(D) = \frac{3(1 - \alpha - 2\beta)}{28}\binom{2}{1}$ unconditionally for every $D \in U(4)$ (Lean Theorems~17--18 and~36).
+
+(c) Explicit exact $\Q(\zeta_8)$ computation of $R(D)$ and the induced $2 \times 2$ affine action (\texttt{C10}, \texttt{C11}) yields every entry of Table~\ref{tab:gates}. All sharp integer thresholds $k^* \in \{9, 6, 4, 2\}$ and the three $1$-layer witnesses ($D_{\mathrm{crit}}$, $H_u$, $D_{\mathrm{sup}}$) are proved constructively in Lean Theorems~20--27 and certified in \texttt{C10}--\texttt{C12}.
 \end{proof}
 
 \begin{table}[ht]
 \centering
-\caption{Exact rational magic eigenvalues $\lambda(D)$, $2 \times 2$ transfer matrices $A(D) = \left(\begin{smallmatrix} \alpha & 4\beta \\ \beta & \alpha \end{smallmatrix}\right)$, $1$-layer ratios $\gamma_{4,2}/\gamma_{4,1}^2$, normalized discriminant floors, and sharp real-rootedness layer thresholds $k^*(D)$ across canonical $2$-qubit gates (\texttt{C10}--\texttt{C12}).}
+\caption{Exact rational magic eigenvalues $\lambda(D)$, $2 \times 2$ transfer matrices $A(D) = \left(\begin{smallmatrix} \alpha & 4\beta \\ \beta & \alpha \end{smallmatrix}\right)$, commutator constants $\gamma_{4,2}$, ratios $\gamma_{4,2}/\gamma_{4,1}^2$, normalized discriminant floors $\Delta_{\mathrm{norm}}$ (evaluated at $k = 1$ for doped gates, $k = 0$ for $\mathrm{Cl}_2$, and exact Haar values for $U(4)$ and $O(4)$), and sharp real-rootedness layer thresholds $k^*(D)$ across canonical $2$-qubit gates (\texttt{C10}--\texttt{C12}).}
 \label{tab:gates}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lccccccc@{}}
 \toprule
-Gate $D \in U(4)$ & $\lambda(D)$ & $(\alpha, \beta)$ & $\gamma_{4,2}^{(1)}$ & Ratio $\gamma_{4,2}^{(1)}/\gamma_{4,1}^2$ & Floor $\Delta_{\mathrm{norm}}^{(1)}$ & $k^*(D)$ & Regime ($k=1$) \\
+Gate $D \in U(4)$ & $\lambda(D)$ & $(\alpha, \beta)$ & $\gamma_{4,2}$ & Ratio $\gamma_{4,2}/\gamma_{4,1}^2$ & Floor $\Delta_{\mathrm{norm}}$ & $k^*(D)$ & Regime ($k=1$) \\
 \midrule
 $\mathrm{Cl}_2$ ($k=0$) & $1$ & $(1, 0)$ & $6/5$ & $135/8 = 16.875$ & $-14/225$ & $\infty$ & Shatters \\
 $T \otimes I$ & $11/15$ & $(19/30, -1/20)$ & $26/25$ & $117/8 = 14.625$ & $-2/45$ & $\mathbf{9}$ & Shatters \\
@@ -564,11 +576,11 @@ Table~\ref{tab:verification} provides an exact provenance audit separating machi
 \toprule
 Layer & Artifacts & Verified Scope \\
 \midrule
-Lean~4.36.0 & \texttt{lean/CommutatorMagic.lean} & $34$ constructive theorems (\texttt{-DwarningAsError=true}, $0$ \texttt{sorry}, $0$ \texttt{Classical.choice}, \\
+Lean~4.36.0 & \texttt{lean/CommutatorMagic.lean} & $36$ constructive theorems (\texttt{-DwarningAsError=true}, $0$ \texttt{sorry}, $0$ \texttt{Classical.choice}, \\
 (zero imports) & (axiom-audited) & only \texttt{[propext, Quot.sound]} or \texttt{[]}): Euler hierarchy, telescoping, \\
  & & Kaneko cancellation \& substitution, all-$n$ Clifford obstruction, $3\times 3$ basis det, \\
- & & $2\times 2$ eigenvector, scalar wall $\frac{135}{16}(1+\lambda^k) \le 9 \Leftrightarrow \lambda^k \le \frac{1}{15}$, $k^* \in \{9,6,4,2\}$, \\
- & & witnesses, exact \texttt{C06} discriminant $-69{,}120$, and $d=4,6$ interlacing. \\
+ & & Frobenius orthogonal decomposition \& $2\times 2$ block reconstruction, scalar wall, \\
+ & & $k^* \in \{9,6,4,2\}$, witnesses, exact \texttt{C06} discriminant $-69{,}120$, $d=4,6$ interlacing. \\
 \addlinespace
 Exact-$\Q/\Q(\zeta_8)$ & \texttt{python/verify\_zero\_float.py} & $16$ SHA-256 certificates (\texttt{C01}--\texttt{C16}, \texttt{MANIFEST.json}), AST-audited: \\
 (pure stdlib) & ($0$ floats, $0$ \texttt{/}, $0$ \texttt{**}) & Sturm $z_d^{(\beta)}$ ($d=2..14$), Jacobi resultants ($m=2..9$), $21$ $\beta$-Jacobi integrals, \\
@@ -579,7 +591,8 @@ Adversarial Tests & \texttt{tests/test\_adversarial.py} & $65/65$ \texttt{pytest
  & & Kaneko invariance, Clifford thresholds, knife-edge/Householder/super-Haar witnesses. \\
 \addlinespace
 Analytical Proofs & Sections~\ref{sec:polya-schur}--\ref{sec:magic-doping} & All-$d$ $\LP$ proof of $z_d^{(\infty)}$, Rolle interlacing, Kaneko PDE $(S,P)$ reduction, \\
-(prose) & & all-$n$ Clifford shattering, rank-$1$ symmetric bilinear contraction for all $D \in U(4)$. \\
+(prose) & & all-$n$ Clifford shattering, rank-$1$ bilinear contraction (anchored by exact $B(M_0,M_0)=0$ \\
+ & & in \texttt{C14}), and Frobenius-adjoint $2\times 2$ transfer block symmetry for all $D \in U(4)$. \\
 \bottomrule
 \end{tabular}}
 \end{table}
@@ -590,7 +603,7 @@ Theorem~\ref{thm:polya-schur} proves all-$d$ real-rootedness of the kernel $z_d^
 \end{openproblem}
 
 \begin{openproblem}[All-$\beta > 0$ Real-Rootedness of $z_d^{(\beta)}$ and $\chi_{m,r,s}^{(\beta)}$ at Non-Integer $\nu = 2/\beta$]
-Theorem~\ref{thm:polya-schur}(c) shows that the Riemann--Liouville multiplier $M_{m,r,\nu}$ fails real-rootedness at $\nu = \frac{1}{2}$ ($m=r=3$), yet exact Sturm chains (\texttt{C01}, \texttt{C05}) certify strict real-rootedness of both $z_d^{\mathrm{Sp}}$ ($d \le 14$) and $\chi_{m,r,s}^{\mathrm{Sp}}$ ($m \le 12$). Prove unconditionally that $z_d^{(\beta)}$ and $\chi_{m,r,s}^{(\beta)}$ are real-rooted for every continuous $\beta > 0$ (in particular $\beta = 4$).
+Theorem~\ref{thm:polya-schur}(c) shows that the Riemann--Liouville multiplier $M_{m,r,\nu}$ fails real-rootedness at $\nu = \frac{1}{2}$ ($m=r=3$), yet exact Sturm chains (\texttt{C01}, \texttt{C05}) certify strict real-rootedness of $z_d^{\mathrm{Sp}}$ ($d \le 14$) and simple strictly positive $y = x^2$ roots of $\chi_{m,r,s}^{\mathrm{Sp}}$ ($m \le 12$, with $x = 0$ of multiplicity $m - 2r$). Prove unconditionally that $z_d^{(\beta)}$ and $\chi_{m,r,s}^{(\beta)}$ are real-rooted for every continuous $\beta > 0$ (in particular $\beta = 4$).
 \end{openproblem}
 
 \begin{openproblem}[Higher-Qubit $T$-Doping and Sharp Minimum of $\lambda(D)$]

@@ -216,7 +216,7 @@ def test_exhaustive_172800_term_2layer_CS_exact():
     assert c14["B_M0_M0"] == "0"
 
 
-def test_lean_file_has_zero_sorry_and_34_theorems():
+def test_lean_file_has_zero_sorry_and_36_theorems():
     lean_txt = (ROOT / "lean" / "CommutatorMagic.lean").read_text(encoding="utf-8")
     # Strip block comments /- ... -/ and line comments -- ... before checking for sorry/axiom
     import re
@@ -224,5 +224,5 @@ def test_lean_file_has_zero_sorry_and_34_theorems():
     no_comments = re.sub(r"--[^\n]*", "", no_comments)
     assert "sorry" not in no_comments
     assert "axiom " not in no_comments
-    assert lean_txt.count("\ntheorem ") == 34
-    assert lean_txt.count("#print axioms ") == 34
+    assert lean_txt.count("\ntheorem ") == 36
+    assert lean_txt.count("#print axioms ") == 36

@@ -402,7 +402,90 @@ theorem non_integer_nu_half_cubic_discriminant_exact :
     + 18 * 16 * 72 * 90 * 35 = -69120 := by
   decide
 
-/-! ### Axiom Audit of All 34 Theorems -/
+/-- Theorem 35: Exact Frobenius inner-product orthogonal decomposition on the 3D span W_3
+    (cleared by 840, homogenized by s):
+    56 j1x j1y + 224 j2x j2y + 21(s - j1x - 2 j2x)(s - j1y - 2 j2y)
+      = 12 s^2 + 28(j1x - 2 j2x)(j1y - 2 j2y) + (7 j1x + 14 j2x - 3 s)(7 j1y + 14 j2y - 3 s). -/
+theorem frobenius_orthogonal_decomposition (s j1x j2x j1y j2y : Int) :
+    56 * (j1x * j1y) + 224 * (j2x * j2y)
+      + 21 * ((s - j1x - 2 * j2x) * (s - j1y - 2 * j2y))
+    = 12 * (s * s) + 28 * ((j1x - 2 * j2x) * (j1y - 2 * j2y))
+      + (7 * j1x + 14 * j2x - 3 * s) * (7 * j1y + 14 * j2y - 3 * s) := by
+  have h1 : (s - j1x - 2 * j2x) * (s - j1y - 2 * j2y)
+      = s * s - s * j1y - 2 * (s * j2y) - j1x * s + j1x * j1y + 2 * (j1x * j2y)
+        - 2 * (j2x * s) + 2 * (j2x * j1y) + 4 * (j2x * j2y) := by
+    simp only [Int.sub_mul, Int.mul_sub]
+    have a1 : s * (2 * j2y) = 2 * (s * j2y) := by ac_rfl
+    have a2 : j1x * (2 * j2y) = 2 * (j1x * j2y) := by ac_rfl
+    have a3 : (2 * j2x) * s = 2 * (j2x * s) := by ac_rfl
+    have a4 : (2 * j2x) * j1y = 2 * (j2x * j1y) := by ac_rfl
+    have a5 : (2 * j2x) * (2 * j2y) = 4 * (j2x * j2y) := by ac_rfl
+    rw [a1, a2, a3, a4, a5]; omega
+  have h2 : (j1x - 2 * j2x) * (j1y - 2 * j2y)
+      = j1x * j1y - 2 * (j1x * j2y) - 2 * (j2x * j1y) + 4 * (j2x * j2y) := by
+    simp only [Int.sub_mul, Int.mul_sub]
+    have b1 : j1x * (2 * j2y) = 2 * (j1x * j2y) := by ac_rfl
+    have b2 : (2 * j2x) * j1y = 2 * (j2x * j1y) := by ac_rfl
+    have b3 : (2 * j2x) * (2 * j2y) = 4 * (j2x * j2y) := by ac_rfl
+    rw [b1, b2, b3]; omega
+  have h3 : (7 * j1x + 14 * j2x - 3 * s) * (7 * j1y + 14 * j2y - 3 * s)
+      = 49 * (j1x * j1y) + 98 * (j1x * j2y) - 21 * (j1x * s)
+        + 98 * (j2x * j1y) + 196 * (j2x * j2y) - 42 * (j2x * s)
+        - 21 * (s * j1y) - 42 * (s * j2y) + 9 * (s * s) := by
+    simp only [Int.sub_mul, Int.add_mul, Int.mul_sub, Int.mul_add]
+    have c1 : (7 * j1x) * (7 * j1y) = 49 * (j1x * j1y) := by ac_rfl
+    have c2 : (7 * j1x) * (14 * j2y) = 98 * (j1x * j2y) := by ac_rfl
+    have c3 : (7 * j1x) * (3 * s) = 21 * (j1x * s) := by ac_rfl
+    have c4 : (14 * j2x) * (7 * j1y) = 98 * (j2x * j1y) := by ac_rfl
+    have c5 : (14 * j2x) * (14 * j2y) = 196 * (j2x * j2y) := by ac_rfl
+    have c6 : (14 * j2x) * (3 * s) = 42 * (j2x * s) := by ac_rfl
+    have c7 : (3 * s) * (7 * j1y) = 21 * (s * j1y) := by ac_rfl
+    have c8 : (3 * s) * (14 * j2y) = 42 * (s * j2y) := by ac_rfl
+    have c9 : (3 * s) * (3 * s) = 9 * (s * s) := by ac_rfl
+    rw [c1, c2, c3, c4, c5, c6, c7, c8, c9]; omega
+  rw [h1, h2, h3]
+  omega
+
+/-- Theorem 36: Reconstructing the 2x2 block-symmetric transfer matrix A(D) = [[a, 4b], [b, a]]
+    and affine shift b(D) = (3(1 - a - 2b)/28) * (2, 1)^T from the two orthogonal eigenfunctionals
+    Lambda = J1 - 2 J2 (eigenvalue a - 2b) and S = J1 + 2 J2 - 3/7 (eigenvalue a + 2b),
+    cleared by 28 and homogenized by s. -/
+theorem transfer_matrix_from_eigenfunctionals (s a b j1 j2 j1' j2' : Int)
+    (hL : j1' - 2 * j2' = (a - 2 * b) * (j1 - 2 * j2))
+    (hS : 7 * (j1' + 2 * j2') - 3 * s = (a + 2 * b) * (7 * (j1 + 2 * j2) - 3 * s)) :
+    28 * j1' = 28 * (a * j1 + 4 * b * j2) + 6 * s - 6 * ((a + 2 * b) * s) ∧
+    28 * j2' = 28 * (b * j1 + a * j2) + 3 * s - 3 * ((a + 2 * b) * s) := by
+  have h1 : (a - 2 * b) * (j1 - 2 * j2) = a * j1 - 2 * (a * j2) - 2 * (b * j1) + 4 * (b * j2) := by
+    simp only [Int.sub_mul, Int.mul_sub]
+    have t1 : a * (2 * j2) = 2 * (a * j2) := by ac_rfl
+    have t2 : (2 * b) * j1 = 2 * (b * j1) := by ac_rfl
+    have t3 : (2 * b) * (2 * j2) = 4 * (b * j2) := by ac_rfl
+    rw [t1, t2, t3]; omega
+  have h2 : (a + 2 * b) * (7 * (j1 + 2 * j2) - 3 * s)
+      = 7 * (a * j1) + 14 * (a * j2) + 14 * (b * j1) + 28 * (b * j2) - 3 * ((a + 2 * b) * s) := by
+    rw [Int.mul_sub]
+    have u1 : (a + 2 * b) * (7 * (j1 + 2 * j2))
+        = 7 * (a * j1) + 14 * (a * j2) + 14 * (b * j1) + 28 * (b * j2) := by
+      simp only [Int.add_mul, Int.mul_add]
+      have v1 : a * (7 * j1) = 7 * (a * j1) := by ac_rfl
+      have v2 : a * (7 * (2 * j2)) = 14 * (a * j2) := by ac_rfl
+      have v3 : (2 * b) * (7 * j1) = 14 * (b * j1) := by ac_rfl
+      have v4 : (2 * b) * (7 * (2 * j2)) = 28 * (b * j2) := by ac_rfl
+      rw [v1, v2, v3, v4]; omega
+    have u2 : (a + 2 * b) * (3 * s) = 3 * ((a + 2 * b) * s) := by ac_rfl
+    rw [u1, u2]
+  rw [h1] at hL
+  rw [h2] at hS
+  have p1 : 28 * (a * j1 + 4 * b * j2) = 28 * (a * j1) + 112 * (b * j2) := by
+    rw [Int.mul_add]
+    have w1 : 28 * (4 * b * j2) = 112 * (b * j2) := by ac_rfl
+    rw [w1]
+  have p2 : 28 * (b * j1 + a * j2) = 28 * (b * j1) + 28 * (a * j2) := by
+    rw [Int.mul_add]
+  rw [p1, p2]
+  exact ⟨by omega, by omega⟩
+
+/-! ### Axiom Audit of All 36 Theorems -/
 #print axioms euler_monomial_action
 #print axioms unitary_crystal_euler_factor
 #print axioms orthogonal_crystal_two_step
@@ -437,5 +520,7 @@ theorem non_integer_nu_half_cubic_discriminant_exact :
 #print axioms d4_two_projection_crystal_to_finite_beta_splitting
 #print axioms basis_3d_linear_independence_det_1_over_56
 #print axioms non_integer_nu_half_cubic_discriminant_exact
+#print axioms frobenius_orthogonal_decomposition
+#print axioms transfer_matrix_from_eigenfunctionals
 
 end CommutatorMagic
