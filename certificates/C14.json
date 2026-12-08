@@ -1,9 +1,12 @@
 {
+  "B_M0_M0": "0",
+  "E_det_M0_M0": "64/15",
+  "M0_orbit_distinct": 360,
   "all_verified": true,
   "id": "C14",
   "lam_1_CS": "1/5",
   "lam_2_CS_exact": "1/25",
   "matches_lam1_squared": true,
   "terms_summed": 172800,
-  "title": "Exhaustive 172,800-Term (15 Paulis x 11,520 Cl_2) Pure-Integer Exact 2-Layer Proof for CS (lam_2 = 1/25 = (1/5)^2)"
+  "title": "Exhaustive 172,800-Term 2-Layer CS Proof (lam_2 = 1/25) & Exact 11,520-Element B(M_0, M_0) = 0 Proof"
 }

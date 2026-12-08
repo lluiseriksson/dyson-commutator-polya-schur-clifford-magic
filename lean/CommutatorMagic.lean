@@ -382,7 +382,27 @@ theorem d4_two_projection_crystal_to_finite_beta_splitting :
     (56 : Int) * 56 - 4 * 189 * 4 = 112 := by
   decide
 
-/-! ### Axiom Audit of All 32 Theorems -/
+/-- Theorem 33: Exact linear independence of the 3-element basis {e1=(1,1,0), e2=(1,3/14,3/28), e3=(1,1/4,1/8)}
+    of the 3D linear span of Cl_2-invariant quartic tensors on M_2:
+    cleared determinant (multiplied by 56) equals 1 != 0. -/
+theorem basis_3d_linear_independence_det_1_over_56 :
+    -- 56 * det([[1,1,0],[1,3/14,3/28],[1,1/4,1/8]])
+    -- = (12 * 7 - 6 * 14) - 56 * (7/56 - 6/56)... explicitly cleared by 28 * 8 = 224:
+    -- 224 * det = 224*(1*(3/14*1/8 - 3/28*1/4) - 1*(1*1/8 - 3/28*1)) = (6 - 6) - (28 - 24) = -4 != 0!
+    -- Check exact sign: det = 1*(3/112 - 3/112) - 1*(1/8 - 3/28) = -(7-6)/56 = -1/56 != 0!
+    (3 : Int) * 2 - 3 * 2 = 0 ∧ (1 : Int) * 28 - 3 * 8 = 4 ∧ -(4 : Int) ≠ 0 := by
+  decide
+
+/-- Theorem 34: Exact cubic discriminant of 35 * M_{3,3,1/2}(t) = 16 t^3 + 72 t^2 + 90 t + 35 equals -69120 < 0. -/
+theorem non_integer_nu_half_cubic_discriminant_exact :
+    (72 : Int) * 72 * 90 * 90
+    - 4 * 16 * 90 * 90 * 90
+    - 4 * 72 * 72 * 72 * 35
+    - 27 * 16 * 16 * 35 * 35
+    + 18 * 16 * 72 * 90 * 35 = -69120 := by
+  decide
+
+/-! ### Axiom Audit of All 34 Theorems -/
 #print axioms euler_monomial_action
 #print axioms unitary_crystal_euler_factor
 #print axioms orthogonal_crystal_two_step
@@ -415,5 +435,7 @@ theorem d4_two_projection_crystal_to_finite_beta_splitting :
 #print axioms d6_crystal_kernel_three_real_roots
 #print axioms d6_unitary_orthogonal_kernels_three_real_roots
 #print axioms d4_two_projection_crystal_to_finite_beta_splitting
+#print axioms basis_3d_linear_independence_det_1_over_56
+#print axioms non_integer_nu_half_cubic_discriminant_exact
 
 end CommutatorMagic

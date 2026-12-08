@@ -1065,14 +1065,52 @@ def main():
                 j2 += u2[a] * u2[b]
             lam2_num_tot += (j1 - 2 * j2)
     lam2_CS_exact = Fraction(lam2_num_tot, 15 * 11520 * 256)
-    c14_ok = (lam2_CS_exact == Fraction(1, 25))
+    # Also verify exact B(M_0, M_0) = 0 over ALL 11,520 elements of Cl_2 for M_0 = (1/2)(XX + XY + YX + YY) in M_2!
+    # Indices in build_paulis_Z8(): P1 = [I, X, Y, Z], index = 4*i + j - 1:
+    #   XX = (1,1) -> 4, XY = (1,2) -> 5, YX = (2,1) -> 8, YY = (2,2) -> 9!
+    m0_idxs = [4, 5, 8, 9]
+    # Verify M_0^2 = I_4 and Lambda(M_0) = 0 in exact Q(zeta_8)
+    M0 = [[Z0 for _ in range(4)] for _ in range(4)]
+    for idx in m0_idxs:
+        for r_i in range(4):
+            for c_i in range(4):
+                M0[r_i][c_i] = M0[r_i][c_i] + paulis[idx][r_i][c_i].scale_Q(Fraction(1, 2))
+    M0_sq = mat_mul_Z8(M0, M0)
+    I4_chk = [[Z1 if i == j else Z0 for j in range(4)] for i in range(4)]
+    assert M0_sq == I4_chk
+    # Exact 11,520-element average E_{C in Cl_2}[det(i[C M_0 C^*, M_0])] using pure integer matrices!
+    # Notice M_0 = (1/2)(XX + XY + YX + YY) -> 2*M_0 has pure integer entries in {0, 1, -1}!
+    # Actually, C M_0 C^* = (1/2)(s0 P_{p0} + s1 P_{p1} + s2 P_{p2} + s3 P_{p3}) where {p0,p1,p2,p3} are the images of m0_idxs!
+    # Since C M_0 C^* and M_0 both depend only on the 4-subset with signs, deduplicate distinct matrices C M_0 C^* across Cl_2 (tiny orbit!)
+    m0_orbit_counts = {}
+    for perm, sgn in cl2_sp:
+        key = tuple(sorted((perm[idx], sgn[idx]) for idx in m0_idxs))
+        m0_orbit_counts[key] = m0_orbit_counts.get(key, 0) + 1
+    det_m0_sum = Z0
+    for key, mult in m0_orbit_counts.items():
+        X_mat = [[Z0 for _ in range(4)] for _ in range(4)]
+        for p_idx, s_val in key:
+            sc = Fraction(s_val, 2)
+            for r_i in range(4):
+                for c_i in range(4):
+                    X_mat[r_i][c_i] = X_mat[r_i][c_i] + paulis[p_idx][r_i][c_i].scale_Q(sc)
+        XM = mat_mul_Z8(X_mat, M0)
+        MX = mat_mul_Z8(M0, X_mat)
+        comm_mat = [[ZI * (XM[r_i][c_i] - MX[r_i][c_i]) for c_i in range(4)] for r_i in range(4)]
+        det_m0_sum = det_m0_sum + det_4x4_Z8(comm_mat).scale_Q(Fraction(mult, 1))
+    E_det_M0_M0 = fdiv(det_m0_sum.to_Q(), Fraction(11520, 1))
+    B_M0_M0 = E_det_M0_M0 * Fraction(15, 64) - Fraction(1, 1)
+    c14_ok = (lam2_CS_exact == Fraction(1, 25)) and (E_det_M0_M0 == Fraction(64, 15)) and (B_M0_M0 == 0)
     certs["C14"] = {
         "id": "C14",
-        "title": "Exhaustive 172,800-Term (15 Paulis x 11,520 Cl_2) Pure-Integer Exact 2-Layer Proof for CS (lam_2 = 1/25 = (1/5)^2)",
+        "title": "Exhaustive 172,800-Term 2-Layer CS Proof (lam_2 = 1/25) & Exact 11,520-Element B(M_0, M_0) = 0 Proof",
         "terms_summed": 15 * 11520,
         "lam_1_CS": "1/5",
         "lam_2_CS_exact": frac_str(lam2_CS_exact),
-        "matches_lam1_squared": c14_ok,
+        "matches_lam1_squared": lam2_CS_exact == Fraction(1, 25),
+        "M0_orbit_distinct": len(m0_orbit_counts),
+        "E_det_M0_M0": frac_str(E_det_M0_M0),
+        "B_M0_M0": frac_str(B_M0_M0),
         "all_verified": c14_ok,
     }
 

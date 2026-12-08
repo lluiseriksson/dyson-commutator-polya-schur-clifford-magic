@@ -64,9 +64,9 @@ At $p = 1$ ($\beta = 2$, unitary) and $p = 2$ ($\beta = 1$, orthogonal), Rolle's
   \;=\; c_{2j}^{(2)}(P_r, Q_s)\prod_{k=0}^{j-1}\frac{m+1-k}{m - k + 2/\beta}
 \]
 for \emph{all} $m \ge 2$, $1 \le j \le r \le s$ ($r + s \le m$), and \emph{all} $\beta > 0$. As $\beta \to \infty$, the PDE decouples into two classical Jacobi ODEs, proving $\chi_{m,r,s}^{(\infty)}(x) = x^{m-2r}\prod_{k=1}^r(x^2 - t_k^*(1-t_k^*))$ where $t_k^* \in (0,1)$ are the zeros of $P_r^{(s-r, m-r-s)}(1-2t)$, whence $\chi_{m,r,s}^{U(m)}(x)$, $\chi_{m,r,s}^{O(m)}(x)$, and all $\chi_{m,r,s}^{(2/p)}(x)$ are strictly real-rooted for all $(m,r,s)$.
-\textbf{Third (Theorem~\ref{thm:clifford}),} we prove that for every $n \ge 2$ ($d = 2^n$) and every non-identity $n$-qubit Pauli pair $(A, B)$, both the complex Clifford group $\mathrm{Cl}_n$ (a unitary $3$-design) and the real Clifford group $\mathrm{Cl}_n^{\R} \subset O(2^n)$ (an orthogonal $3$-design) shatter real-rootedness with \emph{zero nonzero real roots}, matching the Euler law at $j = 1$ ($p_{\mathrm{anti}}^{\R}/p_{\mathrm{anti}}^{\C} = \frac{d+1}{d+2}$) while breaking it for $j \ge 2$; at $d = 4$, exact constants $\gamma_{4,2}^{\mathrm{Cl}_2} = \frac{6}{5} = 2\gamma_{4,2}^{U(4)}$ (ratio $\frac{135}{8} > 9$) and $\gamma_{4,2}^{\mathrm{Cl}_2^{\R}} = 1 = \frac{5}{2}\gamma_{4,2}^{O(4)}$ (ratio $\frac{81}{4} > 9$) settle the sharp $t$-design order $t^*(4) = 4$.
-\textbf{Fourth (Theorem~\ref{thm:magic-doping}),} proving the exact Pauli quartic identity $\frac{1}{15}\sum_{P \neq I}\det(i[P, M]) = \frac{64}{15}(1 + \Lambda(M))$ with $\Lambda(M) := J_1(M) - 2 J_2(M)$ and a rank-$1$ symmetric bilinear contraction theorem on $\mathrm{Cl}_2$-invariant quartic tensors, we prove that $k$-layer $D$-doped Clifford circuits $U_k = C_0 D C_1 \cdots D C_k$ satisfy $\gamma_{4,2}^{(k)}(D) = \frac{3}{5}(1 + \lambda(D)^k)$ for \emph{every} $D \in U(4)$ and \emph{every} $k \ge 0$, yielding exact real-rootedness thresholds $k^*(T\otimes I) = 9$, $k^*(\mathrm{CT}) = 6$, $k^*(T\otimes T) = 4$, $k^*(\mathrm{CS}) = 2$, together with explicit $1$-layer knife-edge ($D_{\mathrm{crit}}$, $\lambda = \frac{1}{15}$, ratio $= 9$, $\Delta = 0$), rational Householder ($H_{(1,1,1,0)}$, $\lambda = \frac{7}{135}$, floor $\frac{2}{2025}$), and super-Haar ($D_{\mathrm{sup}} = \mathrm{CS}\,H^{\otimes 2}\mathrm{CS}$, $\lambda = -\frac{1}{5}$, ratio $\frac{27}{4} < \frac{81}{10} < \frac{135}{16}$, floor $\frac{4}{225} = 4\times$ Haar $U(4)$) witnesses.
-All algebraic theorems and exact computations are verified by $32$ zero-import constructive Lean~4.36.0 theorems ($0$ \texttt{sorry}, $0$ \texttt{Classical.choice}), $16$ AST-pure exact-$\Q/\Q(\zeta_8)$ SHA-256 certificates, and $65$ adversarial \texttt{pytest} checks.
+\textbf{Third (Theorem~\ref{thm:clifford}),} we prove that for every $n \ge 2$ ($d = 2^n$) and every non-identity $n$-qubit Pauli pair $(A, B)$, both the complex Clifford group $\mathrm{Cl}_n$ (a unitary $3$-design) and the real Clifford group $\mathrm{Cl}_n^{\R} \subset O(2^n)$ (an orthogonal $3$-design) shatter real-rootedness with \emph{zero real roots}, matching the Euler law at $j = 1$ ($p_{\mathrm{anti}}^{\R}/p_{\mathrm{anti}}^{\C} = \frac{d+1}{d+2}$) while breaking it for $j \ge 2$; at $d = 4$, exact constants on diagonal (and stabilizer-diagonalizable) representatives $\gamma_{4,2}^{\mathrm{Cl}_2} = \frac{6}{5} = 2\gamma_{4,2}^{U(4)}$ (ratio $\frac{135}{8} > 9$) and $\gamma_{4,2}^{\mathrm{Cl}_2^{\R}} = 1 = \frac{5}{2}\gamma_{4,2}^{O(4)}$ (ratio $\frac{81}{4} > 9$) settle the sharp $t$-design order $t^*(4) = 4$ over both $\calH_4(\C)$ (unitary) and $\Sym_4(\R)$ (orthogonal).
+\textbf{Fourth (Theorem~\ref{thm:magic-doping}),} proving the exact Pauli quartic identity $\frac{1}{15}\sum_{P \neq I}\det(i[P, M]) = \frac{64}{15}(1 + \Lambda(M))$ with $\Lambda(M) := J_1(M) - 2 J_2(M)$ and a closed $3\times 3$ rank-$1$ symmetric bilinear contraction theorem on the $3$-dimensional linear span of $\mathrm{Cl}_2$-invariant quartic tensors (anchored by $B(M_0, M_0) = 0$ at $M_0 = \frac{1}{2}(XX+XY+YX+YY)$), we prove that $k$-layer $D$-doped Clifford circuits $U_k = C_0 D C_1 \cdots D C_k$ satisfy $\gamma_{4,2}^{(k)}(D) = \frac{3}{5}(1 + \lambda(D)^k)$ for \emph{every} $D \in U(4)$ and \emph{every} $k \ge 0$, yielding exact diagonal/stabilizer real-rootedness thresholds $k^*(T\otimes I) = 9$, $k^*(\mathrm{CT}) = 6$, $k^*(T\otimes T) = 4$, $k^*(\mathrm{CS}) = 2$, together with explicit $1$-layer knife-edge ($D_{\mathrm{crit}}$, $\lambda = \frac{1}{15}$, ratio $= 9$, $\Delta = 0$), rational Householder ($H_{(1,1,1,0)}$, $\lambda = \frac{7}{135}$, floor $\frac{2}{2025}$), and super-Haar ($D_{\mathrm{sup}} = \mathrm{CS}\,H^{\otimes 2}\mathrm{CS}$, $\lambda = -\frac{1}{5}$, ratio $\frac{27}{4} < \frac{81}{10} < \frac{135}{16}$, floor $\frac{4}{225} = 4\times$ Haar $U(4)$) witnesses.
+All algebraic theorems and exact computations are verified by $34$ zero-import constructive Lean~4.36.0 theorems ($0$ \texttt{sorry}, $0$ \texttt{Classical.choice}), $16$ AST-pure exact-$\Q/\Q(\zeta_8)$ SHA-256 certificates, and $65$ adversarial \texttt{pytest} checks.
 \end{abstract}
 
 \section{Introduction}
@@ -78,7 +78,7 @@ Finite free probability, initiated by Marcus, Spielman, and Srivastava \cite{Mar
   (p_A \boxminusd^\mu p_B)(x) \;:=\; \E_{U \sim \mu}\det\!\bigl(x I_d - i[A, U B U^*]\bigr)
   \;=\; x^d + \sum_{j=1}^{\lfloor d/2 \rfloor} (-1)^j c_{2j}^\mu(A, B)\, x^{d-2j}
 \end{equation}
-displays far richer spectral structure across symmetry classes $\mu$ and dimensions $d$. In \cite{Eriksson2026CommutatorEuler}, we proved that for every $S_d$-bi-invariant probability measure $\mu$ on $U(d)$, \eqref{eq:comm-def} satisfies the rank-$1$ multiplicative factorization
+displays far richer spectral structure across symmetry classes $\mu$ and dimensions $d$. Here, for a general probability measure $\mu$ on $U(d)$ that is only $S_d$-bi-invariant (where $S_d \subset O(d)$ denotes the group of $d \times d$ permutation matrices, so $P_1 U P_2 \stackrel{d}{=} U$ for all $P_1, P_2 \in S_d$), the expectation \eqref{eq:comm-def} is evaluated on \emph{diagonal} real representatives $A = \diag(\lambda_1, \dots, \lambda_d)$, $B = \diag(\mu_1, \dots, \mu_d) \in \mathrm{Diag}_d(\R)$ (as in \cite[Definition~3.1]{Eriksson2026CommutatorEuler}), ensuring well-definedness as a function of the spectral polynomials $(p_A, p_B)$; for Haar $U(d)$ (resp.\ Haar $O(d)$), conjugation invariance lifts this automatically to all $A, B \in \calH_d(\C)$ (resp.\ all real symmetric $A, B \in \Sym_d(\R)$). In \cite[Theorem~3.3]{Eriksson2026CommutatorEuler}, we proved that for every $S_d$-bi-invariant probability measure $\mu$ on $U(d)$ and all diagonal $A, B \in \mathrm{Diag}_d(\R)$, \eqref{eq:comm-def} satisfies the rank-$1$ multiplicative factorization
 \begin{equation}
 \label{eq:rank1-fact}
   c_{2j}^\mu(A, B) \;=\; \gamma_{d,j}^\mu\, e_{2j}(\Sym(p_A))\, e_{2j}(\Sym(p_B)),
@@ -113,7 +113,7 @@ In this paper, we resolve \textbf{OP1}, \textbf{OP2}, and \textbf{OP3} in a unif
 \section{All-\texorpdfstring{$d$}{d} P\'olya--Schur Real-Rootedness and the Frozen-Crystal Euler Hierarchy}
 \label{sec:polya-schur}
 
-Recall that a real entire function $\varphi(t) = \sum_{j=0}^\infty \frac{\lambda_j}{j!} t^j$ belongs to the Laguerre--P\'olya class $\LP$ if it is the uniform limit on compact subsets of $\C$ of real polynomials with only nonpositive real zeros and nonnegative coefficients. By the classical P\'olya--Schur theorem \cite{PolyaSchur1914,BorceaBranden2009}, if $\varphi \in \LP$, then the diagonal operator $T_\varphi\bigl(\sum_j a_j t^j\bigr) := \sum_j \lambda_j a_j t^j$ preserves the set of real polynomials having only real nonpositive zeros (and preserves simplicity of strictly negative zeros whenever $\varphi$ has infinitely many zeros or $\deg \ge \deg f$).
+Recall that a real entire function $\varphi(t) = \sum_{j=0}^\infty \frac{\lambda_j}{j!} t^j$ belongs to the Laguerre--P\'olya class $\LP$ if it is the uniform limit on compact subsets of $\C$ of real polynomials with only nonpositive real zeros and nonnegative coefficients. By the classical P\'olya--Schur theorem \cite{PolyaSchur1914,BorceaBranden2009}, if $\varphi \in \LP$, then the diagonal operator $T_\varphi\bigl(\sum_j a_j t^j\bigr) := \sum_j \lambda_j a_j t^j$ preserves the set of real polynomials having only real nonpositive zeros; moreover, when $\varphi(0) \neq 0$ and $\varphi$ is transcendental with infinitely many strictly negative zeros (such as $\cosh(\sqrt{t})$), $T_\varphi$ maps any nonconstant polynomial with nonpositive real zeros (not all zero) to one with \emph{simple} strictly negative real zeros \cite{PolyaSchur1914}.
 
 \begin{definition}[All-$\beta$ Dyson Commutator Constants and Frozen-Crystal Limit]
 \label{def:dyson-gamma}
@@ -160,12 +160,12 @@ Let $d \ge 2$ and $m := \lfloor d/2 \rfloor$.
   \label{eq:rl-frac}
     P_{A,B}^{(\beta)}(w) \;=\; \frac{\Gamma(d+1)}{\Gamma(d+\nu+1)}\, w^{-(d-m)}\, D_w^{\nu}\!\Bigl[w^{d-m+\nu}\, P_{A,B}^{(\infty)}(w)\Bigr],
   \end{equation}
-  where $D_w^{\nu}$ is the Riemann--Liouville fractional derivative of order $\nu$. However, the finite-degree multiplier polynomial $M_{m,r,\nu}(t) := \sum_{j=0}^r \binom{r}{j}\frac{(m)_j^\downarrow}{(m+\nu)_j^\downarrow} t^j$ fails real-rootedness for non-integer $\nu \in (0, 1)$; explicitly, at $(m, r, \nu) = (3, 3, \frac{1}{2})$ ($\beta = 4$), $35 M_{3,3,1/2}(t) = 35 + 90 t + 72 t^2 + 16 t^3$ has strictly negative cubic discriminant $\Delta = -10{,}281{,}600 < 0$ (\texttt{C06}).
+  where $D_w^{\nu}$ is the Riemann--Liouville fractional derivative of order $\nu$. However, the finite-degree multiplier polynomial $M_{m,r,\nu}(t) := \sum_{j=0}^r \binom{r}{j}\frac{(m)_j^\downarrow}{(m+\nu)_j^\downarrow} t^j$ fails real-rootedness in general for non-integer $\nu \in (0, 1)$ (while remaining real-rooted for $r \le 2$ and all $\nu > 0$); explicitly, at $(m, r, \nu) = (3, 3, \frac{1}{2})$ ($\beta = 4$), $35 M_{3,3,1/2}(t) = 35 + 90 t + 72 t^2 + 16 t^3$ has strictly negative cubic discriminant $\Delta = -69{,}120 < 0$ (Lean Theorem~34, \texttt{C06}).
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-(a) Reversing $P_d^{(\infty)}(y) = \sum_{j=0}^m (-1)^j c_j y^{m-j}$ via $Q_d^{(\infty)}(t) := t^m P_d^{(\infty)}(-1/t) = \sum_{j=0}^m c_j t^j$, it suffices to show that $Q_d^{(\infty)}(t)$ has $m$ simple strictly negative real roots. Simplifying \eqref{eq:gamma-beta} at $\nu = 0$ yields
+(a) Reversing $P_d^{(\infty)}(y) = \sum_{j=0}^m (-1)^j c_j y^{m-j}$ via $Q_d^{(\infty)}(t) := (-t)^m P_d^{(\infty)}(-1/t) = \sum_{j=0}^m c_j t^j$, it suffices to show that $Q_d^{(\infty)}(t)$ has $m$ simple strictly negative real roots. Simplifying \eqref{eq:gamma-beta} at $\nu = 0$ yields
 \[
   c_j \;=\; \binom{d}{2j}^2 \frac{j!\,(d-2j)!}{(d-j)!}
   \;=\; \binom{d}{2j} \cdot \frac{d!}{(d-j)!} \cdot \frac{j!}{(2j)!}
@@ -184,24 +184,25 @@ Its zeros satisfy $((1+\sqrt{t})/(1-\sqrt{t}))^d = -1$, i.e.\ $\sqrt{t} = i \tan
   \]
   which is of genus $0$ with infinitely many simple strictly negative real zeros.
 \end{enumerate}
-By the P\'olya--Schur theorem \cite{PolyaSchur1914}, $Q_d^{(\infty)} = T_{\lambda^{(2)}} \circ T_{\lambda^{(1)}}(f_0)$ has all $m$ roots real, simple, and strictly negative, proving (a).
+By the P\'olya--Schur theorem \cite{PolyaSchur1914}, since $\lambda_0^{(1)} = \lambda_0^{(2)} = 1 \neq 0$, $T_{\lambda^{(1)}}(f_0)$ has degree $m$ with all $m$ roots real and strictly negative, and applying the transcendental genus-$0$ multiplier $T_{\lambda^{(2)}}$ produces $Q_d^{(\infty)} = T_{\lambda^{(2)}} \circ T_{\lambda^{(1)}}(f_0)$ with all $m$ roots real, simple, and strictly negative, proving (a).
 
-(b) On each monomial $x^{d-2j}$, applying $\frac{1}{2(d+q)}((d+2q) + x\frac{d}{dx})$ multiplies the coefficient by $\frac{(d+2q)+(d-2j)}{2(d+q)} = \frac{d+q-j}{d+q}$ (Lean Theorem~\texttt{euler\_monomial\_action}). Taking the product over $q = 1, \dots, p$ produces
+(b) On each monomial $x^{d-2j}$, applying $\frac{1}{2(d+q)}((d+2q) + x\frac{d}{dx})$ multiplies the coefficient by $\frac{(d+2q)+(d-2j)}{2(d+q)} = \frac{d+q-j}{d+q}$ (Lean Theorem~1). Taking the product over $q = 1, \dots, p$ produces
 \[
   \prod_{q=1}^{p} \frac{d+q-j}{d+q} \;=\; \frac{(d)_j^\downarrow}{(d+p)_j^\downarrow},
 \]
 establishing \eqref{eq:euler-hierarchy}. For real-rootedness and interlacing, rewrite the $q$-th operator on any even (or $x$-times-even) polynomial $g(x) = x^{d-2m} h(x^2)$ with positive simple roots $0 < y_1 < \dots < y_m$:
-\[
+\begin{align*}
   \frac{1}{2(d+q)}\!\left((d+2q) + x\frac{d}{dx}\right)\!g(x)
-  \;=\; \frac{x^{-(d+2q)}}{2(d+q)}\,\frac{d}{dx}\!\bigl(x^{d+2q} g(x)\bigr)
-  \;=\; \frac{y^{-(d+q-m)}}{d+q}\,\frac{d}{dy}\!\bigl(y^{d+q-m} h(y)\bigr)\Big|_{y = x^2}.
-\]
+  &\;=\; \frac{x^{-(d+2q-1)}}{2(d+q)}\,\frac{d}{dx}\!\bigl(x^{d+2q} g(x)\bigr) \\
+  &\;=\; x^{d-2m}\,\frac{y^{-(d+q-m-1)}}{d+q}\,\frac{d}{dy}\!\bigl(y^{d+q-m} h(y)\bigr)\Big|_{y = x^2}.
+\end{align*}
 Since $d + q - m \ge 1$, the function $y \mapsto y^{d+q-m} h(y)$ vanishes at $y = 0$ and at the $m$ simple positive roots $y_1 < \dots < y_m$. By Rolle's theorem, its derivative has a unique root strictly inside each of the $m$ open intervals $(0, y_1), (y_1, y_2), \dots, (y_{m-1}, y_m)$, proving both strict real-rootedness and \eqref{eq:interlacing} inductively for all $p \ge 1$.
 
 (c) For $w = x^2$, the $j$-th monomial in $w^{d-m+\nu} P_{A,B}^{(\infty)}(w)$ is $w^{d - j + \nu}$. Applying $D_w^{\nu}(w^{d-j+\nu}) = \frac{\Gamma(d-j+\nu+1)}{\Gamma(d-j+1)} w^{d-j}$ and multiplying by $\frac{\Gamma(d+1)}{\Gamma(d+\nu+1)} w^{-(d-m)}$ multiplies the $j$-th coefficient by $\frac{(d)_j^\downarrow}{(d+\nu)_j^\downarrow}$, proving \eqref{eq:rl-frac}. At $(m, r, \nu) = (3, 3, \frac{1}{2})$, direct evaluation yields $M_{3,3,1/2}(t) = 1 + \frac{18}{7} t + \frac{72}{35} t^2 + \frac{16}{35} t^3$; clearing $35$ gives $16 t^3 + 72 t^2 + 90 t + 35$ with cubic discriminant
 \[
-  72^2 \cdot 90^2 - 4\cdot 16\cdot 90^3 - 4\cdot 72^3 \cdot 35 - 27\cdot 16^2\cdot 35^2 + 18\cdot 16\cdot 72\cdot 90\cdot 35 \;=\; -10{,}281{,}600 \;<\; 0 \quad (\texttt{C06}).
+  72^2 \cdot 90^2 - 4\cdot 16\cdot 90^3 - 4\cdot 72^3 \cdot 35 - 27\cdot 16^2\cdot 35^2 + 18\cdot 16\cdot 72\cdot 90\cdot 35 \;=\; -69{,}120 \;<\; 0
 \]
+(Lean Theorem~34, \texttt{C06}).
 \end{proof}
 
 \begin{remark}[Symplectic $\beta = 4$ Kernel Certification]
@@ -251,7 +252,7 @@ Let $m \ge 2$, $1 \le r \le s$ with $r + s \le m$, and $\beta > 0$ ($\nu := 2/\b
   \[
     \chi_{m,r,s}^{(2/p)}(x) \;=\; \left[\prod_{q=1}^{p} \frac{1}{2(m+q)}\!\left((m+2q) + x\frac{d}{dx}\right)\right] \chi_{m,r,s}^{(\infty)}(x),
   \]
-  and $\chi_{m,r,s}^{(2/p)}(x)$ has all $m$ roots real (with all $r$ roots in $y = x^2$ lying in $(0, \frac{1}{4}]$), with strict root interlacing whenever the Jacobi pushforward roots $t_k^*(1-t_k^*)$ are distinct (and strict splitting of symmetric pairs $t_k^* + t_{r+1-k}^* = 1$ for every finite $p \ge 1$).
+  and $\chi_{m,r,s}^{(2/p)}(x)$ has all $m$ roots real (with all $r$ roots in $y = x^2$ lying strictly in $(0, \frac{1}{4})$ for every finite $p \ge 1$), with strict root interlacing whenever the Jacobi pushforward roots $t_k^*(1-t_k^*)$ are distinct (and strict splitting of symmetric pairs $t_k^* + t_{r+1-k}^* = 1$ for every finite $p \ge 1$).
 \end{enumerate}
 \end{theorem}
 
@@ -345,8 +346,8 @@ Let $\calP_n := \{I, X, Y, Z\}^{\otimes n}$ denote the $4^n$ Hermitian $n$-qubit
     \qquad
     \frac{p_{\mathrm{anti}}^{\mathrm{Cl}_n^{\R}}}{p_{\mathrm{anti}}^{\mathrm{Cl}_n}} \;=\; \frac{d + 1}{d + 2}.
   \end{equation}
-  Since $d/2 = 2^{n-1}$ is even for every $n \ge 2$, \eqref{eq:clifford-poly} is strictly positive for all $x \in \R \setminus \{0\}$ and therefore has \emph{zero nonzero real roots}. Its quadratic coefficient $c_2^\mu = 2 d\, p_{\mathrm{anti}}^\mu$ obeys the orthogonal-to-unitary Euler ratio $\frac{d+1}{d+2}$ identically (from the $2$-design property), whereas every higher coefficient $c_{2j}^\mu$ ($j \ge 2$) breaks the Euler law $\frac{d+2-j}{d+2}$.
-  \item \textbf{Exact $d = 4$ $S_4$-bi-invariant constants and sharp $t^*(4) = 4$:} Since $S_4 \cong \mathrm{AGL}(2, \F_2) \subset \mathrm{Cl}_2^{\R} \subset \mathrm{Cl}_2$ ($|\mathrm{Cl}_2/U(1)| = 11{,}520$, $|\mathrm{Cl}_2^{\R}/\{\pm I\}| = 1{,}152$), both groups are $S_4$-bi-invariant and obey \eqref{eq:rank1-fact} with exact constants
+  Since $d/2 = 2^{n-1}$ is even for every $n \ge 2$ and $0 < p_{\mathrm{anti}}^{\mu} < 1$, \eqref{eq:clifford-poly} is strictly positive for all $x \in \R$ (taking value $p_{\mathrm{anti}}^\mu 4^{d/2} > 0$ at $x = 0$) and therefore has \emph{zero real roots}. Its quadratic coefficient $c_2^\mu = 2 d\, p_{\mathrm{anti}}^\mu$ obeys the orthogonal-to-unitary Euler ratio $\frac{d+1}{d+2}$ identically (from the $2$-design property), whereas every higher coefficient $c_{2j}^\mu$ ($j \ge 2$) breaks the Euler law $\frac{d+2-j}{d+2}$.
+  \item \textbf{Exact $d = 4$ $S_4$-bi-invariant constants and sharp $t^*(4) = 4$:} Since $S_4 \cong \mathrm{AGL}(2, \F_2) \subset \mathrm{Cl}_2^{\R} \subset \mathrm{Cl}_2$ ($|\mathrm{Cl}_2/U(1)| = 11{,}520$, $|\mathrm{Cl}_2^{\R}/\{\pm I\}| = 1{,}152$), both groups are $S_4$-bi-invariant and obey \eqref{eq:rank1-fact} on all diagonal representatives $A, B \in \mathrm{Diag}_4(\R)$ (and, by Clifford bi-invariance, on all pairs simultaneously diagonalizable in any $2$-qubit stabilizer basis for $\mathrm{Cl}_2$, resp.\ real stabilizer basis for $\mathrm{Cl}_2^{\R}$) with exact constants
   \begin{align}
     \gamma_{4,1}^{\mathrm{Cl}_2} &= \frac{4}{15} = \gamma_{4,1}^{U(4)}, &
     \gamma_{4,2}^{\mathrm{Cl}_2} &= \frac{6}{5} = 2\,\gamma_{4,2}^{U(4)}, &
@@ -355,8 +356,8 @@ Let $\calP_n := \{I, X, Y, Z\}^{\otimes n}$ denote the $4^n$ Hermitian $n$-qubit
     \gamma_{4,2}^{\mathrm{Cl}_2^{\R}} &= 1 = \frac{5}{2}\,\gamma_{4,2}^{O(4)}, &
     \frac{\gamma_{4,2}^{\mathrm{Cl}_2^{\R}}}{(\gamma_{4,1}^{\mathrm{Cl}_2^{\R}})^2} &= \frac{81}{4} > 9. \label{eq:cl2r-consts}
   \end{align}
-  Because $\mathrm{Cl}_2$ is a unitary $3$-design and $\mathrm{Cl}_2^{\R}$ is an orthogonal $3$-design while every unitary/orthogonal $4$-design reproduces $p_A \boxminus_4^{U(4)/O(4)} p_B$ identically, the exact minimum design order guaranteeing universal real-rootedness at $d = 4$ is $t^*(4) = 4$.
-  \item \textbf{Exact Haar-mixing thresholds:} For convex mixtures $\mu_p := (1-p)\mu_{\mathrm{Cl}_2} + p\mu_{U(4)}$ (resp.\ $\mu_p^{\R} := (1-p)\mu_{\mathrm{Cl}_2^{\R}} + p\mu_{O(4)}$), $p_A \boxminus_4^{\mu_p} p_B$ is universally real-rooted if and only if $p \ge \frac{14}{15}$ (resp.\ $p \ge \frac{25}{27}$).
+  Because $\mathrm{Cl}_2$ is a unitary $3$-design and $\mathrm{Cl}_2^{\R}$ is an orthogonal $3$-design that both shatter real-rootedness already on $A = B = Z \otimes I \in \mathrm{Diag}_4(\R)$, while every unitary $4$-design reproduces $p_A \boxminus_4^{U(4)} p_B$ identically on all $A, B \in \calH_4(\C)$ and every orthogonal $4$-design reproduces $p_A \boxminus_4^{O(4)} p_B$ identically on all real symmetric $A, B \in \Sym_4(\R)$, the exact minimum design order guaranteeing universal real-rootedness at $d = 4$ is $t^*(4) = 4$ in both the unitary ($\calH_4(\C)$) and orthogonal ($\Sym_4(\R)$) settings.
+  \item \textbf{Exact Haar-mixing thresholds on diagonal/stabilizer representatives:} For convex mixtures $\mu_p := (1-p)\mu_{\mathrm{Cl}_2} + p\mu_{U(4)}$ (resp.\ $\mu_p^{\R} := (1-p)\mu_{\mathrm{Cl}_2^{\R}} + p\mu_{O(4)}$), $p_A \boxminus_4^{\mu_p} p_B$ (resp.\ $p_A \boxminus_4^{\mu_p^{\R}} p_B$) is real-rooted for all diagonal $A, B \in \mathrm{Diag}_4(\R)$ (and all stabilizer-diagonalizable, resp.\ real-stabilizer-diagonalizable, pairs) if and only if $p \ge \frac{14}{15}$ (resp.\ $p \ge \frac{25}{27}$).
 \end{enumerate}
 \end{theorem}
 
@@ -365,12 +366,12 @@ Let $\calP_n := \{I, X, Y, Z\}^{\otimes n}$ denote the $4^n$ Hermitian $n$-qubit
 
 For $\mathrm{Cl}_n^{\R}$, a Pauli $P \in \calP_n$ is real symmetric iff it contains an even number of $Y$ factors; there are $\frac{d(d+1)}{2} - 1 = \frac{(d+2)(d-1)}{2}$ such non-identity Paulis, and $\mathrm{Cl}_n^{\R}$ acts transitively on them \cite{HashagenFlammiaGrossWallman2018}. For $A = Z \otimes I^{\otimes (n-1)}$, a real symmetric Pauli $P = P_1 \otimes P'$ anticommutes with $A$ iff $P_1 \in \{X, Y\}$ and the total number of $Y$ factors is even: $P_1 = X$ requires $P'$ symmetric ($\frac{2^{n-1}(2^{n-1}+1)}{2}$ choices) and $P_1 = Y$ requires $P'$ skew-symmetric ($\frac{2^{n-1}(2^{n-1}-1)}{2}$ choices), totaling $2^{2n-2} = d^2/4$ anticommuting real symmetric Paulis. Thus $p_{\mathrm{anti}}^{\mathrm{Cl}_n^{\R}} = \frac{d^2/4}{(d+2)(d-1)/2} = \frac{d^2}{2(d+2)(d-1)}$, and dividing gives $\frac{d+1}{d+2}$ (Lean Theorem~\texttt{clifford\_real\_complex\_euler\_j1\_ratio}, \texttt{C07}). Since $d/2 = 2^{n-1}$ is even for $n \ge 2$ and $0 < p_{\mathrm{anti}}^\mu < 1$, $(1-p)x^d + p(x^2-4)^{d/2} > 0$ for all $x \in \R \setminus \{0\}$ (Lean Theorem~\texttt{clifford\_zero\_real\_roots\_all\_n}).
 
-(b) Every affine bijection $v \mapsto Mv + b$ on $\F_2^2$ ($S_4 \cong \mathrm{AGL}(2, \F_2)$) is realized as a product of $\mathrm{CNOT}$ and $X$ gates inside $\mathrm{Cl}_2^{\R} \subset \mathrm{Cl}_2$, so both groups are $S_4$-bi-invariant (\texttt{C13}). Evaluating \eqref{eq:clifford-poly} at $d = 4$ on $A = B = Z \otimes I$ (where $e_2(\Sym) = -4$, $e_4(\Sym) = \frac{8}{3}$) yields:
+(b) Every affine bijection $v \mapsto Mv + b$ on $\F_2^2$ ($S_4 \cong \mathrm{AGL}(2, \F_2)$) is realized as a product of $\mathrm{CNOT}$ and $X$ gates inside $\mathrm{Cl}_2^{\R} \subset \mathrm{Cl}_2$, so both groups are $S_4$-bi-invariant (\texttt{C13}) and hence obey \eqref{eq:rank1-fact} on all diagonal $A, B \in \mathrm{Diag}_4(\R)$ (and by $\mathrm{Cl}_2$- resp.\ $\mathrm{Cl}_2^{\R}$-bi-invariance, on all pairs diagonalizable in any stabilizer, resp.\ real stabilizer, basis). Evaluating \eqref{eq:clifford-poly} at $d = 4$ on $A = B = Z \otimes I$ (where $e_2(\Sym) = -4$, $e_4(\Sym) = \frac{8}{3}$) yields:
 \begin{itemize}[leftmargin=1.8em]
   \item $\mathrm{Cl}_2$: $p_{\mathrm{anti}} = \frac{8}{15} \implies x^4 - \frac{64}{15} x^2 + \frac{128}{15}$, so $\gamma_{4,1} = \frac{4}{15}$, $\gamma_{4,2} = \frac{6}{5}$, ratio $\frac{135}{8} > 9$, $\Delta = -\frac{3584}{225} < 0$ (Lean Theorem~13).
   \item $\mathrm{Cl}_2^{\R}$: $p_{\mathrm{anti}} = \frac{4}{9} \implies x^4 - \frac{32}{9} x^2 + \frac{64}{9}$, so $\gamma_{4,1} = \frac{2}{9}$, $\gamma_{4,2} = 1$, ratio $\frac{81}{4} > 9$, $\Delta = -\frac{1280}{81} < 0$ (Lean Theorem~14).
 \end{itemize}
-By Theorem~5.2(a) of \cite{Eriksson2026CommutatorEuler}, universal real-rootedness at $d = 4$ holds iff $\gamma_{4,2}^\mu / (\gamma_{4,1}^\mu)^2 \le 9$; hence $3$-designs fail while every $4$-design succeeds, proving $t^*(4) = 4$.
+By \cite[Theorem~5.2(a)]{Eriksson2026CommutatorEuler}, universal real-rootedness on diagonal representatives at $d = 4$ holds iff $\gamma_{4,2}^\mu / (\gamma_{4,1}^\mu)^2 \le 9$; hence $3$-designs fail already at $A = B = Z \otimes I$, while every unitary $4$-design matches Haar $U(4)$ on all $\calH_4(\C)$ and every orthogonal $4$-design matches Haar $O(4)$ on all $\Sym_4(\R)$, proving $t^*(4) = 4$. (Note that orthogonal ensembles such as $O(4)$ and $\mathrm{Cl}_2^{\R}$ must be restricted to real symmetric $\Sym_4(\R)$: on complex skew-symmetric $Y \otimes I \in \calH_4(\C)$, Haar $O(4)$ already gives $x^4 - \frac{8}{3}x^2 + \frac{64}{15}$ with $\Delta = -\frac{448}{45} < 0$.)
 
 (c) For $\mu_p$, $\gamma_{4,1}^{\mu_p} = \frac{4}{15}$ is constant while $\gamma_{4,2}^{\mu_p} = (1-p)\frac{6}{5} + p\frac{3}{5} = \frac{3(2-p)}{5}$, so $\frac{\gamma_{4,2}^{\mu_p}}{(\gamma_{4,1}^{\mu_p})^2} = \frac{135(2-p)}{16} \le 9 \iff p \ge \frac{14}{15}$. Similarly, $\mu_p^{\R}$ has $\frac{81(5-3p)}{20} \le 9 \iff p \ge \frac{25}{27}$ (Lean Theorem~15).
 \end{proof}
@@ -445,18 +446,19 @@ since every commuting pair produces a unique $R$ and every quadruple in $\calQ_2
 \label{thm:magic-doping}
 \leavevmode
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2em]
-  \item \textbf{Universal exponential contraction law (all $D \in U(4)$, all $k \ge 0$):} For every $D \in U(4)$ and every integer $k \ge 0$, the $k$-layer doped Clifford ensemble $\mu_k(D)$ in \eqref{eq:doped-circuit} has exact commutator constants
+  \item \textbf{Universal exponential contraction law (all $D \in U(4)$, all $k \ge 0$):} For every $D \in U(4)$ and every integer $k \ge 0$, on all diagonal representatives $A, B \in \mathrm{Diag}_4(\R)$ (and all pairs simultaneously diagonalizable in any $2$-qubit stabilizer basis), the $k$-layer doped Clifford ensemble $\mu_k(D)$ in \eqref{eq:doped-circuit} obeys \eqref{eq:rank1-fact} with exact commutator constants
   \begin{equation}
   \label{eq:doped-exp-law}
     \gamma_{4,1}^{(k)}(D) \;=\; \frac{4}{15},
     \qquad
     \gamma_{4,2}^{(k)}(D) \;=\; \frac{3}{5}\Bigl(1 + \lambda(D)^k\Bigr).
   \end{equation}
-  Consequently, $p_A \boxminus_4^{\mu_k(D)} p_B$ is real-rooted for \emph{all} $A, B \in \calH_4(\C)$ if and only if
+  Consequently, $p_A \boxminus_4^{\mu_k(D)} p_B$ is real-rooted for \emph{all} diagonal (and stabilizer-diagonalizable) $A, B \in \mathrm{Diag}_4(\R)$ if and only if
   \begin{equation}
   \label{eq:magic-wall}
     \lambda(D)^k \;\le\; \frac{1}{15}.
   \end{equation}
+  More generally, for arbitrary (non-diagonal) involutions $X, Y \in \calM_2$, $\E_{U \sim \mu_k(D)}\det(xI_4 - i[X, U Y U^*]) = x^4 - \frac{64}{15}x^2 + \frac{64}{15}(1 + \lambda(D)^k \Lambda(X)\Lambda(Y))$, which explicitly exhibits basis dependence off stabilizer bases whenever $\lambda(D) \neq 0$.
   \item \textbf{Exact $2 \times 2$ Clifford transfer matrix:} On the two-dimensional expectation vector $(J_1, J_2)^\top$, each doped layer acts as an exact affine map $(J_1', J_2')^\top = A(D)(J_1, J_2)^\top + b(D)$ where $A(D) = \left(\begin{smallmatrix} \alpha & 4\beta \\ \beta & \alpha \end{smallmatrix}\right)$ has universal Haar fixed point $(\frac{3}{14}, \frac{3}{28})^\top$ (annihilating $\Lambda$) and universal left eigenvector $(1, -2)$ with eigenvalue $\alpha - 2\beta = \lambda(D)$.
   \item \textbf{Sharp critical layer counts and extremal $1$-layer witnesses:} Table~\ref{tab:gates} summarizes exact rational $\lambda(D)$, $A(D)$, and critical thresholds $k^*(D)$ for canonical gates, including:
   \begin{itemize}[leftmargin=1.5em]
@@ -476,9 +478,21 @@ since every commuting pair produces a unique $R$ and every quadruple in $\calQ_2
 \[
   B(X, Y) \;:=\; \frac{15}{64}\,\E_{C \sim \mathrm{Cl}_2}\!\bigl[\det(i[C X C^*, Y])\bigr] - 1.
 \]
-Under $C \sim \mathrm{Unif}(\mathrm{Cl}_2)$, averaging over the Pauli subgroup $\calP_2$ kills every quartic monomial $w_a w_b w_c w_d$ in $C X C^* = \sum_a w_a P_a$ unless $a \oplus b \oplus c \oplus d = 0$ in $\F_2^4$. The surviving $\mathrm{Sp}(4, \F_2)$-orbits are precisely $J_1$, $J_2$, $J_3$, $Q_2$, and $\calQ_3$. By Lemma~\ref{lem:pauli-quartic}(b)--(c) and $\|v\|_2^2 = 1$, we have $J_3 = \frac{1}{2}(1 - J_1 - 2 J_2)$, $Q_2 = -\frac{1}{2} J_2$, and $\E_{C \sim \mathrm{Cl}_2}[\calQ_3] = 0$. Therefore, the $\mathrm{Cl}_2$-averaged quartic tensor $\mathcal{T}(X) := \E_{C \sim \mathrm{Cl}_2}[(C X C^*)^{\otimes 4}]$ lies in a \emph{two-dimensional} affine space $\mathcal{V}_2$ parameterized by $(J_1(X), J_2(X))$ (and equivalently spanned linearly by the Haar $U(4)$ tensor $\mathcal{T}_{\mathrm{Haar}}$, which has $(J_1^{\mathrm{Haar}}, J_2^{\mathrm{Haar}}) = (\frac{3}{14}, \frac{3}{28})$, and the pure-Pauli tensor $\mathcal{T}_{\mathrm{Pauli}}$ at $(1, 0)$).
+Under $C \sim \mathrm{Unif}(\mathrm{Cl}_2)$, averaging over the Pauli subgroup $\calP_2$ kills every quartic monomial $w_a w_b w_c w_d$ in $C X C^* = \sum_a w_a P_a$ unless $a \oplus b \oplus c \oplus d = 0$ in $\F_2^4$. The surviving $\mathrm{Sp}(4, \F_2)$-orbits are precisely $J_1$, $J_2$, $J_3$, $Q_2$, and $\calQ_3$. By Lemma~\ref{lem:pauli-quartic}(b)--(c) and $\|v\|_2^2 = 1$, we have $J_3 = \frac{1}{2}(1 - J_1 - 2 J_2)$, $Q_2 = -\frac{1}{2} J_2$, and $\E_{C \sim \mathrm{Cl}_2}[\calQ_3] = 0$. Therefore, the $\mathrm{Cl}_2$-averaged quartic tensor $\mathcal{T}(X) := \E_{C \sim \mathrm{Cl}_2}[(C X C^*)^{\otimes 4}]$ lies in the $2$-dimensional affine plane $\mathcal{V}_2$ parameterized by $(J_1(X), J_2(X))$, whose linear span $\mathcal{W}_3 := \mathrm{span}_{\R}(\mathcal{V}_2)$ is $3$-dimensional with coordinate vector $\mathbf{u}(X) := (1, J_1(X), J_2(X)) \in \R^3$.
 
-Now $B(X, Y)$ is a symmetric bilinear form on the $2$-dimensional linear span of $\{\mathcal{T}_{\mathrm{Haar}}, \mathcal{T}_{\mathrm{Pauli}}\}$. Because Haar $U(4)$ gives $\E_{U \sim U(4)}[\det(i[U X U^*, Y])] = \frac{64}{15}$ for \emph{every} $Y \in \calM_2$ (by \eqref{eq:gamma-UO} with $e_4(\Sym(Z_1)) = \frac{8}{3}$ and $\gamma_{4,2}^{U(4)} = \frac{3}{5}$), we have $B(\mathcal{T}_{\mathrm{Haar}}, Y) = B(X, \mathcal{T}_{\mathrm{Haar}}) = 0$ identically. A symmetric bilinear form on a $2$-dimensional space with a $1$-dimensional nullspace has rank at most $1$; evaluating at $X = P \in \calP_2 \setminus \{I\}$ via Lemma~\ref{lem:pauli-quartic}(a) gives $B(P, Y) = \Lambda(Y)$ and $B(P, P) = 1$, forcing
+To determine the symmetric bilinear form $B$ completely on $\mathcal{W}_3$, pick three explicit elements whose coordinate vectors form a basis of $\R^3$:
+\begin{enumerate}[label=\roman*.,leftmargin=2em]
+  \item $e_1 := \mathcal{T}(Z \otimes I)$ at $\mathbf{u}_1 = (1, 1, 0)$ (with $\Lambda = 1$);
+  \item $e_2 := \mathcal{T}_{\mathrm{Haar}} := \E_{U \sim U(4)}[(U(Z \otimes I)U^*)^{\otimes 4}]$ at $\mathbf{u}_2 = (1, \frac{3}{14}, \frac{3}{28})$ (with $\Lambda = 0$);
+  \item $e_3 := \mathcal{T}(M_0)$ for the explicit involution $M_0 := \frac{1}{2}(X\otimes X + X\otimes Y + Y\otimes X + Y\otimes Y) = (T\otimes T)(X\otimes X)(T\otimes T)^* \in \calM_2$, which has $J_1(M_0) = 4 \cdot \frac{1}{16} = \frac{1}{4}$ and $J_2(M_0) = 2 \cdot \frac{1}{16} = \frac{1}{8}$ (two commuting pairs $\{XX, YY\}$ and $\{XY, YX\}$), hence $\mathbf{u}_3 = (1, \frac{1}{4}, \frac{1}{8})$ and $\Lambda(M_0) = \frac{1}{4} - 2\cdot\frac{1}{8} = 0$.
+\end{enumerate}
+The determinant of $[\mathbf{u}_1; \mathbf{u}_2; \mathbf{u}_3]$ is $-\frac{1}{56} \neq 0$ (Lean Theorem~33), confirming $\{e_1, e_2, e_3\}$ is a linear basis of $\mathcal{W}_3$. Now evaluate all six entries of the symmetric $3 \times 3$ Gram matrix $G_{ab} := B(e_a, e_b)$:
+\begin{itemize}[leftmargin=1.8em]
+  \item By Lemma~\ref{lem:pauli-quartic}(a), $B(e_1, Y) = \Lambda(Y)$ for all $Y \in \calM_2$, giving $G_{11} = 1$, $G_{12} = 0$, $G_{13} = \Lambda(M_0) = 0$.
+  \item Because Haar $U(4)$ gives $\E_{U \sim U(4)}[\det(i[U X U^*, Y])] = \frac{64}{15}$ for every $Y \in \calM_2$, we have $B(e_2, Y) = 0$ for all $Y$, giving $G_{22} = 0$ and $G_{23} = 0$.
+  \item Exact exhaustive enumeration over all $11{,}520$ elements of $\mathrm{Cl}_2$ in pure exact $\Q(\zeta_8)$ arithmetic (\texttt{C14}) evaluates $\E_{C \sim \mathrm{Cl}_2}[\det(i[C M_0 C^*, M_0])] = \frac{64}{15}$ identically, giving $G_{33} = B(M_0, M_0) = 0$.
+\end{itemize}
+Hence $G = \diag(1, 0, 0)$ in the basis $\{e_1, e_2, e_3\}$, where the linear functional $\Lambda(\mathbf{u}) = u_2 - 2 u_3$ satisfies $\Lambda(\mathbf{u}_1) = 1$, $\Lambda(\mathbf{u}_2) = \Lambda(\mathbf{u}_3) = 0$. This proves unconditionally
 \begin{equation}
 \label{eq:rank1-B}
   B(X, Y) \;=\; \Lambda(X)\,\Lambda(Y) \qquad \forall\, X, Y \in \calM_2.
@@ -490,7 +504,7 @@ Substituting $X = D^* P D$ and averaging over $P \in \calP_2 \setminus \{I\}$ yi
   \;=\; \left(\frac{1}{15}\sum_{P \neq I} \Lambda(D^* P D)\right)\Lambda(Y)
   \;=\; \lambda(D)\,\Lambda(Y),
 \]
-where $\lambda(D^*) = \lambda(D)$ follows from $\sum_{P,Q \neq I}\det(i[P, D Q D^*]) = \sum_{P,Q \neq I}\det(i[D^* P D, Q])$. Inducting on $k$ from $\Lambda(Q) = 1$ gives $\E[\Lambda(U_k Q U_k^*)] = \lambda(D)^k$, hence $c_4^{(k)}(Z_1, Z_1) = \frac{64}{15}(1 + \lambda(D)^k)$ and $\gamma_{4,2}^{(k)}(D) = \frac{3}{5}(1 + \lambda(D)^k)$ (verified exhaustively across all $15 \times 11{,}520 = 172{,}800$ pure-integer terms for $k = 2$ on $\mathrm{CS}$ in \texttt{C14}). Equivalence \eqref{eq:magic-wall} follows from Lean Theorem~\texttt{magic\_wall\_iff\_one\_fifteenth}: $\frac{(3/5)(1+\lambda^k)}{(4/15)^2} = \frac{135}{16}(1 + \lambda^k) \le 9 \iff \lambda^k \le \frac{1}{15}$.
+where $\lambda(D^*) = \lambda(D)$ follows from $\sum_{P,Q \neq I}\det(i[P, D Q D^*]) = \sum_{P,Q \neq I}\det(i[D^* P D, Q])$. Inducting on $k$ from any $X, Y \in \calM_2$ yields $\E_{U \sim \mu_k(D)}[\det(i[X, U Y U^*])] = \frac{64}{15}(1 + \lambda(D)^k \Lambda(X)\Lambda(Y))$. Specializing to $X = Y = Z \otimes I$ (where $\Lambda = 1$) gives $c_4^{(k)}(Z_1, Z_1) = \frac{64}{15}(1 + \lambda(D)^k)$ and $\gamma_{4,2}^{(k)}(D) = \frac{3}{5}(1 + \lambda(D)^k)$ (verified exhaustively across all $15 \times 11{,}520 = 172{,}800$ pure-integer terms for $k = 2$ on $\mathrm{CS}$ in \texttt{C14}). Applying \cite[Theorem~5.2(a)]{Eriksson2026CommutatorEuler} for $S_4$-bi-invariant measures on diagonal representatives $A, B \in \mathrm{Diag}_4(\R)$ together with Lean Theorem~19 ($\frac{135}{16}(1+\lambda^k) \le 9 \iff \lambda^k \le \frac{1}{15}$) yields \eqref{eq:magic-wall}.
 
 (b)--(c) Explicit exact $\Q(\zeta_8)$ computation of $R(D)$ and the induced $2 \times 2$ affine action on $(J_1, J_2)$ (\texttt{C10}, \texttt{C11}) yields the entries of Table~\ref{tab:gates}, confirming $A_{11} = A_{22}$, $A_{12} = 4 A_{21}$, $b_1 = 2 b_2$, and Haar fixed point $(\frac{3}{14}, \frac{3}{28})$ (Lean Theorems~17--18). All sharp integer thresholds $k^* \in \{9, 6, 4, 2\}$ and the three $1$-layer witnesses ($D_{\mathrm{crit}}$, $H_u$, $D_{\mathrm{sup}}$) are proved constructively in Lean Theorems~20--27 and certified in \texttt{C10}--\texttt{C12}.
 \end{proof}
@@ -504,7 +518,7 @@ where $\lambda(D^*) = \lambda(D)$ follows from $\sum_{P,Q \neq I}\det(i[P, D Q D
 \toprule
 Gate $D \in U(4)$ & $\lambda(D)$ & $(\alpha, \beta)$ & $\gamma_{4,2}^{(1)}$ & Ratio $\gamma_{4,2}^{(1)}/\gamma_{4,1}^2$ & Floor $\Delta_{\mathrm{norm}}^{(1)}$ & $k^*(D)$ & Regime ($k=1$) \\
 \midrule
-$\mathrm{Cl}_2$ ($k=0$) & $1$ & $(1, 0)$ & $6/5$ & $135/8 = 16.875$ & $-7/100$ & $\infty$ & Shatters \\
+$\mathrm{Cl}_2$ ($k=0$) & $1$ & $(1, 0)$ & $6/5$ & $135/8 = 16.875$ & $-14/225$ & $\infty$ & Shatters \\
 $T \otimes I$ & $11/15$ & $(19/30, -1/20)$ & $26/25$ & $117/8 = 14.625$ & $-2/45$ & $\mathbf{9}$ & Shatters \\
 $\mathrm{CT}$ & $3/5$ & $(43/80, -1/32)$ & $24/25$ & $27/2 = 13.500$ & $-8/225$ & $\mathbf{6}$ & Shatters \\
 $T \otimes T$ & $7/15$ & $(23/60, -1/24)$ & $22/25$ & $99/8 = 12.375$ & $-2/75$ & $\mathbf{4}$ & Shatters \\
@@ -550,15 +564,16 @@ Table~\ref{tab:verification} provides an exact provenance audit separating machi
 \toprule
 Layer & Artifacts & Verified Scope \\
 \midrule
-Lean~4.36.0 & \texttt{lean/CommutatorMagic.lean} & $32$ constructive theorems (\texttt{-DwarningAsError=true}, $0$ \texttt{sorry}, $0$ \texttt{Classical.choice}, \\
+Lean~4.36.0 & \texttt{lean/CommutatorMagic.lean} & $34$ constructive theorems (\texttt{-DwarningAsError=true}, $0$ \texttt{sorry}, $0$ \texttt{Classical.choice}, \\
 (zero imports) & (axiom-audited) & only \texttt{[propext, Quot.sound]} or \texttt{[]}): Euler hierarchy, telescoping, \\
- & & Kaneko cancellation \& parameter substitution, all-$n$ Clifford obstruction, \\
- & & $2\times 2$ eigenvector, wall $\lambda \le \frac{1}{15}$, $k^* \in \{9,6,4,2\}$, witnesses, $d=4,6$ interlacing. \\
+ & & Kaneko cancellation \& substitution, all-$n$ Clifford obstruction, $3\times 3$ basis det, \\
+ & & $2\times 2$ eigenvector, scalar wall $\frac{135}{16}(1+\lambda^k) \le 9 \Leftrightarrow \lambda^k \le \frac{1}{15}$, $k^* \in \{9,6,4,2\}$, \\
+ & & witnesses, exact \texttt{C06} discriminant $-69{,}120$, and $d=4,6$ interlacing. \\
 \addlinespace
 Exact-$\Q/\Q(\zeta_8)$ & \texttt{python/verify\_zero\_float.py} & $16$ SHA-256 certificates (\texttt{C01}--\texttt{C16}, \texttt{MANIFEST.json}), AST-audited: \\
 (pure stdlib) & ($0$ floats, $0$ \texttt{/}, $0$ \texttt{**}) & Sturm $z_d^{(\beta)}$ ($d=2..14$), Jacobi resultants ($m=2..9$), $21$ $\beta$-Jacobi integrals, \\
  & & $60/60$ $\calQ_3$ involutions, $21$ Pauli determinant checks, $11{,}520$ $\mathrm{Cl}_2$ \& $1{,}152$ $\mathrm{Cl}_2^{\R}$, \\
- & & exhaustive $172{,}800$-term $k=2$ $\mathrm{CS}$ ($\lambda_2 = \frac{1}{25}$), extreme $d=6..12$ Sturm (\texttt{C15}). \\
+ & & $172{,}800$-term $k=2$ $\mathrm{CS}$ ($\lambda_2 = \frac{1}{25}$), exact $B(M_0,M_0)=0$, $d=6..12$ Sturm (\texttt{C15}). \\
 \addlinespace
 Adversarial Tests & \texttt{tests/test\_adversarial.py} & $65/65$ \texttt{pytest} checks verifying all SHA-256 hashes, AST purity, Jacobi resultants, \\
  & & Kaneko invariance, Clifford thresholds, knife-edge/Householder/super-Haar witnesses. \\
