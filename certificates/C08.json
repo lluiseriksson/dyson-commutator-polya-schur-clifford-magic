@@ -1,0 +1,11 @@
+{
+  "all_verified": true,
+  "id": "C08",
+  "num_anti_pairs": 60,
+  "num_comm_pairs": 45,
+  "num_paulis": 15,
+  "num_quads2": 45,
+  "num_quads3": 60,
+  "q3_all_60_annihilated": true,
+  "title": "Exact Q(zeta_8) 2-Qubit Pauli Combinatorics and 60/60 Q_3 Clifford-Involution Annihilation Proof"
+}

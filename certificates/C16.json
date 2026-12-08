@@ -1,0 +1,6 @@
+{
+  "all_verified": true,
+  "id": "C16",
+  "title": "AST Zero-Float, Zero-TrueDiv, Zero-Pow Purity Audit of python/verify_zero_float.py",
+  "violations": []
+}

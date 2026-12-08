@@ -1,0 +1,101 @@
+{
+  "all_verified": true,
+  "certificates": {
+    "C01": {
+      "all_verified": true,
+      "file": "C01.json",
+      "sha256": "e7df7e5e8b70cb75b0ca25ea55037d96c04d6c96901377cd576d58ef52eb32c0",
+      "title": "Exact-Q Sturm Strict Real-Rootedness of z_d^(beta) (d=2..14, beta in {2/3, 1, 2, 4, inf})"
+    },
+    "C02": {
+      "all_verified": true,
+      "file": "C02.json",
+      "sha256": "6fe8a5d99a23623582dff9f671442535c3bd75975f6e1fa536314b2c7124505d",
+      "title": "Exact Integer-Order Euler-Derivative Hierarchy z_d^(2/p) = prod E_{d,q} z_d^(inf) (d=2..12, p=1..3)"
+    },
+    "C03": {
+      "all_verified": true,
+      "file": "C03.json",
+      "sha256": "15451bf9d6874327779fe584a27ecaa776ee47b93a2be7d5c37de7c8a4296c85",
+      "title": "Exact Frozen-Crystal Jacobi Pushforward Identification across ALL (m,r,s) with 2<=m<=9"
+    },
+    "C04": {
+      "all_verified": true,
+      "file": "C04.json",
+      "sha256": "a45a08259de4a29a16607d3d801071d858a79056f06f5a18b1da8f682a5944f8",
+      "title": "Exact Symbolic Beta-Jacobi Integration vs Universal Kaneko-Selberg Master Law (21 triples, beta=2,4,6)"
+    },
+    "C05": {
+      "all_verified": true,
+      "file": "C05.json",
+      "sha256": "da21a13b065a16e0c4a63892a3f5399fdaf5a52534a0e1076ee6327ee8859870",
+      "title": "Exact-Q Sturm Strict Real-Rootedness of All Two-Projection chi_{m,r,s}^(beta) (m=4..12, beta=1,2,4)"
+    },
+    "C06": {
+      "all_verified": true,
+      "file": "C06.json",
+      "sha256": "dd41f419160555e0f741958f1d08d4f48556578c7582456ac50a1c67ab31cd04",
+      "title": "Exact Failure of Fractional Polya-Schur Multiplier at Non-Integer nu = 1/2 (m=3, r=3)"
+    },
+    "C07": {
+      "all_verified": true,
+      "file": "C07.json",
+      "sha256": "838c8d0a3048776d72ce3a25fe13574bd25aff124c6fca1f005d95b4c6541f75",
+      "title": "Exact All-n Complex & Real Clifford Anticommutation Laws, Euler j=1 Match, and Zero Real Roots (n=2..8)"
+    },
+    "C08": {
+      "all_verified": true,
+      "file": "C08.json",
+      "sha256": "afe210c211964555836558c86c2e3fe6e1d5625148c7d3ae86810c15c535373b",
+      "title": "Exact Q(zeta_8) 2-Qubit Pauli Combinatorics and 60/60 Q_3 Clifford-Involution Annihilation Proof"
+    },
+    "C09": {
+      "all_verified": true,
+      "file": "C09.json",
+      "sha256": "22c6b0e47c8ca454683403b7acbe6d62bf335bf40da19eb26f175b780bce7d8d",
+      "title": "Exact Q(zeta_8) Verification of Pauli Quartic Commutator Identity & J2 + 2 Q2 = 0 (21 matrices)"
+    },
+    "C10": {
+      "all_verified": true,
+      "file": "C10.json",
+      "sha256": "995ec866e07803b9d52cd242a2b2e3d825f32a8e4f2fdad1690a579e4966f63f",
+      "title": "Exact Rational 1-Layer Magic Eigenvalues, Ratios, and Discriminant Floors for 7 Canonical Gates"
+    },
+    "C11": {
+      "all_verified": true,
+      "file": "C11.json",
+      "sha256": "bd9ef46b4ad512db9eae45ad687fb34d846ca9ef31cf2c9de56b9d0f044f132c",
+      "title": "Exact 2x2 Rational Clifford Transfer Matrices A = [[a, 4b], [b, a]] & Haar Fixed Point (3/14, 3/28)"
+    },
+    "C12": {
+      "all_verified": true,
+      "file": "C12.json",
+      "sha256": "6b95f2f2b1b269f8ccea144961157c25261c34f4205c26b142565dc08773e686",
+      "title": "Exact Sharp k-Layer Magic Phase Transition Thresholds k*(D) across 7 Canonical Gates"
+    },
+    "C13": {
+      "all_verified": true,
+      "file": "C13.json",
+      "sha256": "613285d4baf133bee7a93c7a89dd21469268cbbf3b0289cc7a0e16dbc46cadba",
+      "title": "Exact Group Enumeration of Cl_2 (11,520) and Cl_2^R (1,152) via Exact Signed Permutations"
+    },
+    "C14": {
+      "all_verified": true,
+      "file": "C14.json",
+      "sha256": "b91b795efc9322cce93eeaaacfb4d974a27959d059381ea59cf6c38d401f6d8e",
+      "title": "Exhaustive 172,800-Term (15 Paulis x 11,520 Cl_2) Pure-Integer Exact 2-Layer Proof for CS (lam_2 = 1/25 = (1/5)^2)"
+    },
+    "C15": {
+      "all_verified": true,
+      "file": "C15.json",
+      "sha256": "47aecee273d03bbdbee34f839e961e2a61f36423ed4af463ac70a3ebae2cccc9",
+      "title": "Exact-Q Sturm Real-Rootedness of Extreme Multi-Scale Self-Commutators (d=6,8,10,12, O/U/Sp/Crystal)"
+    },
+    "C16": {
+      "all_verified": true,
+      "file": "C16.json",
+      "sha256": "d67a0faf096cc0a5cf9b26f1afc0c83b3d74470c41f772507e5bdac67f2830de",
+      "title": "AST Zero-Float, Zero-TrueDiv, Zero-Pow Purity Audit of python/verify_zero_float.py"
+    }
+  }
+}

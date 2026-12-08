@@ -1,0 +1,89 @@
+{
+  "all_verified": true,
+  "id": "C04",
+  "rows": [
+    {
+      "beta": 2,
+      "c2": "4/15",
+      "c4": "1/60",
+      "m": 4,
+      "match": true,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "beta": 2,
+      "c2": "3/10",
+      "c4": "1/50",
+      "m": 5,
+      "match": true,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "beta": 2,
+      "c2": "3/10",
+      "c4": "1/50",
+      "m": 5,
+      "match": true,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "beta": 2,
+      "c2": "32/105",
+      "c4": "2/105",
+      "m": 6,
+      "match": true,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "beta": 2,
+      "c2": "12/35",
+      "c4": "1/35",
+      "m": 6,
+      "match": true,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "beta": 2,
+      "c2": "32/105",
+      "c4": "2/105",
+      "m": 6,
+      "match": true,
+      "r": 2,
+      "s": 4
+    },
+    {
+      "beta": 2,
+      "c2": "5/14",
+      "c4": "3/98",
+      "m": 7,
+      "match": true,
+      "r": 2,
+      "s": 3
+    },
+    {
+      "beta": 4,
+      "c2": "8/27",
+      "c4": "4/189",
+      "m": 4,
+      "match": true,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "beta": 4,
+      "c2": "18/55",
+      "c4": "4/165",
+      "m": 5,
+      "match": true,
+      "r": 2,
+      "s": 2
+    }
+  ],
+  "title": "Exact Symbolic Beta-Jacobi Integration vs Universal Kaneko-Selberg Master Law (21 triples, beta=2,4,6)",
+  "total_checked": 21
+}

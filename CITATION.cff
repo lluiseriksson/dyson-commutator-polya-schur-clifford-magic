@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, Lean proofs, or exact certificates, please cite it as below."
+title: "All-d Polya-Schur Real-Rootedness, the Universal Kaneko-Selberg All-Beta Two-Projection Law, Frozen-Crystal Jacobi Interlacing, and Exact Clifford T-Doping Magic Phase Transitions for Finite Free Commutators"
+authors:
+  - family-names: Eriksson
+    given-names: Lluis
+    email: editor@airr.science
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/lluiseriksson/dyson-commutator-polya-schur-clifford-magic"

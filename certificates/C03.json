@@ -1,0 +1,56 @@
+{
+  "all_verified": true,
+  "id": "C03",
+  "sample": [
+    {
+      "exact_match": true,
+      "m": 2,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "exact_match": true,
+      "m": 3,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "exact_match": true,
+      "m": 3,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "exact_match": true,
+      "m": 4,
+      "r": 1,
+      "s": 1
+    },
+    {
+      "exact_match": true,
+      "m": 4,
+      "r": 1,
+      "s": 2
+    },
+    {
+      "exact_match": true,
+      "m": 4,
+      "r": 1,
+      "s": 3
+    },
+    {
+      "exact_match": true,
+      "m": 4,
+      "r": 2,
+      "s": 2
+    },
+    {
+      "exact_match": true,
+      "m": 5,
+      "r": 1,
+      "s": 1
+    }
+  ],
+  "title": "Exact Frozen-Crystal Jacobi Pushforward Identification across ALL (m,r,s) with 2<=m<=9",
+  "total_checked": 70
+}

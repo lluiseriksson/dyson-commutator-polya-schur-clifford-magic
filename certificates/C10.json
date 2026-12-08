@@ -1,0 +1,84 @@
+{
+  "all_verified": true,
+  "id": "C10",
+  "rows": [
+    {
+      "J1": "11/15",
+      "J2": "0",
+      "gamma_4_2": "26/25",
+      "gate": "TI",
+      "lambda": "11/15",
+      "match": true,
+      "norm_disc_floor": "-2/45",
+      "passes_s4_wall_k1": false,
+      "ratio_g2_over_g1sq": "117/8"
+    },
+    {
+      "J1": "8/15",
+      "J2": "1/30",
+      "gamma_4_2": "22/25",
+      "gate": "TT",
+      "lambda": "7/15",
+      "match": true,
+      "norm_disc_floor": "-2/75",
+      "passes_s4_wall_k1": false,
+      "ratio_g2_over_g1sq": "99/8"
+    },
+    {
+      "J1": "2/5",
+      "J2": "1/10",
+      "gamma_4_2": "18/25",
+      "gate": "CS",
+      "lambda": "1/5",
+      "match": true,
+      "norm_disc_floor": "-2/225",
+      "passes_s4_wall_k1": false,
+      "ratio_g2_over_g1sq": "81/8"
+    },
+    {
+      "J1": "13/20",
+      "J2": "1/40",
+      "gamma_4_2": "24/25",
+      "gate": "CT",
+      "lambda": "3/5",
+      "match": true,
+      "norm_disc_floor": "-8/225",
+      "passes_s4_wall_k1": false,
+      "ratio_g2_over_g1sq": "27/2"
+    },
+    {
+      "J1": "17/60",
+      "J2": "13/120",
+      "gamma_4_2": "16/25",
+      "gate": "D_crit",
+      "lambda": "1/15",
+      "match": true,
+      "norm_disc_floor": "0",
+      "passes_s4_wall_k1": true,
+      "ratio_g2_over_g1sq": "9"
+    },
+    {
+      "J1": "11/80",
+      "J2": "27/160",
+      "gamma_4_2": "12/25",
+      "gate": "D_sup",
+      "lambda": "-1/5",
+      "match": true,
+      "norm_disc_floor": "4/225",
+      "passes_s4_wall_k1": true,
+      "ratio_g2_over_g1sq": "27/4"
+    },
+    {
+      "J1": "319/1215",
+      "J2": "128/1215",
+      "gamma_4_2": "142/225",
+      "gate": "H_house",
+      "lambda": "7/135",
+      "match": true,
+      "norm_disc_floor": "2/2025",
+      "passes_s4_wall_k1": true,
+      "ratio_g2_over_g1sq": "71/8"
+    }
+  ],
+  "title": "Exact Rational 1-Layer Magic Eigenvalues, Ratios, and Discriminant Floors for 7 Canonical Gates"
+}

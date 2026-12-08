@@ -1,0 +1,64 @@
+{
+  "all_verified": true,
+  "id": "C09",
+  "sample": [
+    {
+      "J2_plus_2Q2_zero": true,
+      "gate": "TI",
+      "lhs": "128/15",
+      "match": true,
+      "q_idx": 0,
+      "rhs": "128/15"
+    },
+    {
+      "J2_plus_2Q2_zero": true,
+      "gate": "TI",
+      "lhs": "32/5",
+      "match": true,
+      "q_idx": 3,
+      "rhs": "32/5"
+    },
+    {
+      "J2_plus_2Q2_zero": true,
+      "gate": "TI",
+      "lhs": "128/15",
+      "match": true,
+      "q_idx": 11,
+      "rhs": "128/15"
+    },
+    {
+      "J2_plus_2Q2_zero": true,
+      "gate": "TT",
+      "lhs": "32/5",
+      "match": true,
+      "q_idx": 0,
+      "rhs": "32/5"
+    },
+    {
+      "J2_plus_2Q2_zero": true,
+      "gate": "TT",
+      "lhs": "32/5",
+      "match": true,
+      "q_idx": 3,
+      "rhs": "32/5"
+    },
+    {
+      "J2_plus_2Q2_zero": true,
+      "gate": "TT",
+      "lhs": "128/15",
+      "match": true,
+      "q_idx": 11,
+      "rhs": "128/15"
+    },
+    {
+      "J2_plus_2Q2_zero": true,
+      "gate": "CS",
+      "lhs": "64/15",
+      "match": true,
+      "q_idx": 0,
+      "rhs": "64/15"
+    }
+  ],
+  "title": "Exact Q(zeta_8) Verification of Pauli Quartic Commutator Identity & J2 + 2 Q2 = 0 (21 matrices)",
+  "total_checked": 21
+}

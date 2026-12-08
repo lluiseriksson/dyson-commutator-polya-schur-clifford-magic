@@ -1,0 +1,78 @@
+{
+  "all_verified": true,
+  "id": "C01",
+  "sample": [
+    {
+      "d": 2,
+      "deg_y": 1,
+      "ensemble": "O_b1",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 2,
+      "deg_y": 1,
+      "ensemble": "U_b2",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 2,
+      "deg_y": 1,
+      "ensemble": "Sp_b4",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 2,
+      "deg_y": 1,
+      "ensemble": "Crystal_binf",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 2,
+      "deg_y": 1,
+      "ensemble": "SubO_p3",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 3,
+      "deg_y": 1,
+      "ensemble": "O_b1",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 3,
+      "deg_y": 1,
+      "ensemble": "U_b2",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 3,
+      "deg_y": 1,
+      "ensemble": "Sp_b4",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 3,
+      "deg_y": 1,
+      "ensemble": "Crystal_binf",
+      "pass": true,
+      "sturm_pos": 1
+    },
+    {
+      "d": 3,
+      "deg_y": 1,
+      "ensemble": "SubO_p3",
+      "pass": true,
+      "sturm_pos": 1
+    }
+  ],
+  "title": "Exact-Q Sturm Strict Real-Rootedness of z_d^(beta) (d=2..14, beta in {2/3, 1, 2, 4, inf})",
+  "total_checked": 65
+}

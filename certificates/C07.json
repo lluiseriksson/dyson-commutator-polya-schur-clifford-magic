@@ -1,0 +1,63 @@
+{
+  "all_verified": true,
+  "id": "C07",
+  "rows": [
+    {
+      "d": 4,
+      "n": 2,
+      "p_C": "8/15",
+      "p_R": "4/9",
+      "ratio_R_over_C": "5/6",
+      "zero_real_roots": true
+    },
+    {
+      "d": 8,
+      "n": 3,
+      "p_C": "32/63",
+      "p_R": "16/35",
+      "ratio_R_over_C": "9/10",
+      "zero_real_roots": true
+    },
+    {
+      "d": 16,
+      "n": 4,
+      "p_C": "128/255",
+      "p_R": "64/135",
+      "ratio_R_over_C": "17/18",
+      "zero_real_roots": true
+    },
+    {
+      "d": 32,
+      "n": 5,
+      "p_C": "512/1023",
+      "p_R": "256/527",
+      "ratio_R_over_C": "33/34",
+      "zero_real_roots": true
+    },
+    {
+      "d": 64,
+      "n": 6,
+      "p_C": "2048/4095",
+      "p_R": "1024/2079",
+      "ratio_R_over_C": "65/66",
+      "zero_real_roots": true
+    },
+    {
+      "d": 128,
+      "n": 7,
+      "p_C": "8192/16383",
+      "p_R": "4096/8255",
+      "ratio_R_over_C": "129/130",
+      "zero_real_roots": true
+    },
+    {
+      "d": 256,
+      "n": 8,
+      "p_C": "32768/65535",
+      "p_R": "16384/32895",
+      "ratio_R_over_C": "257/258",
+      "zero_real_roots": true
+    }
+  ],
+  "title": "Exact All-n Complex & Real Clifford Anticommutation Laws, Euler j=1 Match, and Zero Real Roots (n=2..8)"
+}

@@ -1,0 +1,13 @@
+{
+  "all_verified": true,
+  "cubic_discriminant": "-69120",
+  "id": "C06",
+  "poly_coeffs_asc": [
+    "35",
+    "90",
+    "72",
+    "16"
+  ],
+  "strictly_negative": true,
+  "title": "Exact Failure of Fractional Polya-Schur Multiplier at Non-Integer nu = 1/2 (m=3, r=3)"
+}

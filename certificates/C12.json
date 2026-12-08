@@ -1,0 +1,63 @@
+{
+  "all_verified": true,
+  "id": "C12",
+  "rows": [
+    {
+      "gate": "TI",
+      "k_star": 9,
+      "lam_at_k_minus_1": "214358881/2562890625",
+      "lam_at_k_star": "2357947691/38443359375",
+      "lambda": "11/15",
+      "sharp_transition": true
+    },
+    {
+      "gate": "CT",
+      "k_star": 6,
+      "lam_at_k_minus_1": "243/3125",
+      "lam_at_k_star": "729/15625",
+      "lambda": "3/5",
+      "sharp_transition": true
+    },
+    {
+      "gate": "TT",
+      "k_star": 4,
+      "lam_at_k_minus_1": "343/3375",
+      "lam_at_k_star": "2401/50625",
+      "lambda": "7/15",
+      "sharp_transition": true
+    },
+    {
+      "gate": "CS",
+      "k_star": 2,
+      "lam_at_k_minus_1": "1/5",
+      "lam_at_k_star": "1/25",
+      "lambda": "1/5",
+      "sharp_transition": true
+    },
+    {
+      "gate": "D_crit",
+      "k_star": 1,
+      "lam_at_k_minus_1": "1",
+      "lam_at_k_star": "1/15",
+      "lambda": "1/15",
+      "sharp_transition": true
+    },
+    {
+      "gate": "H_house",
+      "k_star": 1,
+      "lam_at_k_minus_1": "1",
+      "lam_at_k_star": "7/135",
+      "lambda": "7/135",
+      "sharp_transition": true
+    },
+    {
+      "gate": "D_sup",
+      "k_star": 1,
+      "lam_at_k_minus_1": "1",
+      "lam_at_k_star": "-1/5",
+      "lambda": "-1/5",
+      "sharp_transition": true
+    }
+  ],
+  "title": "Exact Sharp k-Layer Magic Phase Transition Thresholds k*(D) across 7 Canonical Gates"
+}

@@ -1,0 +1,154 @@
+{
+  "all_verified": true,
+  "id": "C11",
+  "rows": [
+    {
+      "A": [
+        [
+          "19/30",
+          "-1/5"
+        ],
+        [
+          "-1/20",
+          "19/30"
+        ]
+      ],
+      "b": [
+        "1/10",
+        "1/20"
+      ],
+      "eig_lambda": "11/15",
+      "eig_second": "8/15",
+      "gate": "TI",
+      "haar_fp_exact": true,
+      "structure_exact": true
+    },
+    {
+      "A": [
+        [
+          "23/60",
+          "-1/6"
+        ],
+        [
+          "-1/24",
+          "23/60"
+        ]
+      ],
+      "b": [
+        "3/20",
+        "3/40"
+      ],
+      "eig_lambda": "7/15",
+      "eig_second": "3/10",
+      "gate": "TT",
+      "haar_fp_exact": true,
+      "structure_exact": true
+    },
+    {
+      "A": [
+        [
+          "1/4",
+          "1/10"
+        ],
+        [
+          "1/40",
+          "1/4"
+        ]
+      ],
+      "b": [
+        "3/20",
+        "3/40"
+      ],
+      "eig_lambda": "1/5",
+      "eig_second": "3/10",
+      "gate": "CS",
+      "haar_fp_exact": true,
+      "structure_exact": true
+    },
+    {
+      "A": [
+        [
+          "43/80",
+          "-1/8"
+        ],
+        [
+          "-1/32",
+          "43/80"
+        ]
+      ],
+      "b": [
+        "9/80",
+        "9/160"
+      ],
+      "eig_lambda": "3/5",
+      "eig_second": "19/40",
+      "gate": "CT",
+      "haar_fp_exact": true,
+      "structure_exact": true
+    },
+    {
+      "A": [
+        [
+          "23/240",
+          "7/120"
+        ],
+        [
+          "7/480",
+          "23/240"
+        ]
+      ],
+      "b": [
+        "3/16",
+        "3/32"
+      ],
+      "eig_lambda": "1/15",
+      "eig_second": "1/8",
+      "gate": "D_crit",
+      "haar_fp_exact": true,
+      "structure_exact": true
+    },
+    {
+      "A": [
+        [
+          "-19/320",
+          "9/32"
+        ],
+        [
+          "9/128",
+          "-19/320"
+        ]
+      ],
+      "b": [
+        "63/320",
+        "63/640"
+      ],
+      "eig_lambda": "-1/5",
+      "eig_second": "13/160",
+      "gate": "D_sup",
+      "haar_fp_exact": true,
+      "structure_exact": true
+    },
+    {
+      "A": [
+        [
+          "79/1215",
+          "32/1215"
+        ],
+        [
+          "8/1215",
+          "79/1215"
+        ]
+      ],
+      "b": [
+        "16/81",
+        "8/81"
+      ],
+      "eig_lambda": "7/135",
+      "eig_second": "19/243",
+      "gate": "H_house",
+      "haar_fp_exact": true,
+      "structure_exact": true
+    }
+  ],
+  "title": "Exact 2x2 Rational Clifford Transfer Matrices A = [[a, 4b], [b, a]] & Haar Fixed Point (3/14, 3/28)"
+}
